@@ -289,7 +289,3 @@ D) 50
 - **Q28: C)** 
 - **Q29: A)** 
 - **Q30: D)** 
-
----
-
-Prepared for classroom practice.
