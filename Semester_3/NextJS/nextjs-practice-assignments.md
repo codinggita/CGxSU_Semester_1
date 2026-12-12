@@ -45,6 +45,10 @@ Small, focused tasks based on the kind of work Next.js developers get in real te
 | 24 | Request IDs and Error Reporting              | 🔴    | `proxy.ts` headers, `instrumentation.ts`, `after()` |
 | 25 | Streaming Text Response                      | 🔴    | Streaming Route Handlers, `ReadableStream`     |
 | 26 | Cart Badge Across Pages                      | 🟢    | Zustand, `persist`, hydration                  |
+| 27 | Admin Dashboard with Independent Panels      | 🟡    | Parallel routes, slot `loading`/`error`, `default.tsx` |
+| 28 | Multi-Step Onboarding Form                   | 🟡    | Per-step Zod validation, Server Actions, resumable state |
+| 29 | Fix the Data Leak                            | 🔴    | Data Access Layer, `server-only`, DTOs, ownership checks |
+| 30 | A/B Test the Landing Page                    | 🟡    | `proxy.ts` rewrites, sticky cookies, conversion tracking |
 
 ---
 
@@ -589,6 +593,106 @@ Small, focused tasks based on the kind of work Next.js developers get in real te
 - [ ] The count survives a page reload and closing the tab.
 - [ ] No hydration warnings in the console.
 - [ ] The header itself stays a Server Component; only the badge is a Client Component.
+
+---
+
+## 27. Admin Dashboard with Independent Panels 🟡
+
+**Scenario:** The admin dashboard has a stats panel, an activity feed and an alerts panel. When the activity service is slow or down, the whole dashboard shows a spinner or crashes. Each panel must load, fail and navigate on its own.
+
+**Tasks**
+
+- Create `/admin` with a layout that renders `children` plus three **parallel route** slots: `@stats`, `@activity` and `@alerts`.
+- Simulate different delays in each slot (1 s, 3 s, 5 s) and give each slot its own `loading.tsx`.
+- Make `@activity` throw an error randomly and give it its own `error.tsx` with a **Retry** button.
+- Add two tabs inside the stats slot — `/admin` (Today) and `/admin/weekly` (This Week) — using `@stats/page.tsx` and `@stats/weekly/page.tsx`.
+- Add `default.tsx` to every slot (and to `children` where needed).
+
+**Acceptance Criteria**
+
+- [ ] Each panel shows its own skeleton and appears independently.
+- [ ] When `@activity` fails, the stats and alerts panels still work, and Retry reloads only the activity panel.
+- [ ] Switching between the stats tabs does not reload the activity or alerts panels.
+- [ ] The slot folder names do not appear in the URL (`/admin/weekly`, not `/admin/stats/weekly`).
+- [ ] README explains what `@activity` and `@alerts` show after a **refresh** on `/admin/weekly` versus after **clicking** the tab, and why.
+
+**Bonus:** Add `@adminView` and `@userView` slots and render one of them based on a role read on the server.
+
+---
+
+## 28. Multi-Step Onboarding Form 🟡
+
+**Scenario:** New customers sign up through a long form and 60% of them give up halfway. Product wants a 3-step onboarding wizard, and users who close the tab should continue where they left off.
+
+**Tasks**
+
+- Build `/onboarding/account`, `/onboarding/company` and `/onboarding/plan` as three steps with a progress bar.
+  - **Account:** name, email
+  - **Company:** company name, team size (select), role
+  - **Plan:** Free / Pro / Business (radio), accept terms (checkbox)
+- Write one Zod schema per step and validate each step with a Server Action before moving to the next.
+- Save progress on the server (an in-memory store or MongoDB, keyed by a cookie ID).
+- Block skipping ahead: opening `/onboarding/plan` before finishing earlier steps redirects to the first incomplete step.
+- On the last step, show a summary of all answers with **Edit** links before the final **Finish** button.
+
+**Acceptance Criteria**
+
+- [ ] Each step shows field-level errors and keeps typed values when validation fails.
+- [ ] Closing the tab and returning resumes at the correct step with saved answers filled in.
+- [ ] Typing a later step's URL directly redirects back to the first incomplete step.
+- [ ] The final Server Action validates **all** steps again with a combined schema before finishing.
+
+---
+
+## 29. Fix the Data Leak 🔴
+
+**Scenario:** A security audit found two problems in the notes app: the browser receives every user's `passwordHash` in the page data, and any logged-in user can delete another user's note by changing the ID in the request. Fix both.
+
+**Tasks**
+
+- Start with a small notes app: a `User` (`name`, `email`, `passwordHash`, `role`) and `Note` (`title`, `body`, `ownerId`). Use a fake session (a cookie holding the user ID) if you have no auth yet.
+- Reproduce the bugs first:
+  - Pass the full user object from the database to a Client Component and find `passwordHash` in the browser (React DevTools or page source).
+  - Call the delete Server Action with another user's note ID and confirm it succeeds.
+- Create a **Data Access Layer** in `lib/dal/` with `import "server-only"` at the top of each file.
+  - `getCurrentUser()` reads the session on the server.
+  - `getMyNotes()` and `deleteNote(id)` always filter by the current user's ID.
+  - Return **DTOs** — plain objects with only the fields the UI needs (`{ id, name }`, never `passwordHash`).
+- Update pages and Server Actions to use only the DAL, never the models directly.
+
+**Acceptance Criteria**
+
+- [ ] `passwordHash` no longer appears anywhere in the browser.
+- [ ] Deleting another user's note returns an error and the note stays in the database.
+- [ ] Importing a DAL file into a Client Component causes a build error (thanks to `server-only`).
+- [ ] README shows the bug, the fix, and explains why hiding a button in the UI is not a security fix.
+
+---
+
+## 30. A/B Test the Landing Page 🟡
+
+**Scenario:** Marketing has two versions of the landing page — one with a "Start free trial" hero, one with a product video hero. They want half the visitors to see each version on the **same URL** (`/`) and to know which one gets more sign-ups.
+
+**Tasks**
+
+- Create two landing pages: `app/variants/a/page.tsx` and `app/variants/b/page.tsx`, each with a **Sign up** button.
+- In `proxy.ts`, for requests to `/`:
+  - If the visitor has no `ab-landing` cookie, randomly assign `a` or `b` (50/50) and set the cookie for 30 days.
+  - **Rewrite** (not redirect) the request to `/variants/a` or `/variants/b`, so the browser URL stays `/`.
+- Allow forcing a variant for QA with `/?variant=b` (and update the cookie).
+- Record events with a Route Handler `POST /api/ab-events` (`{ variant, event: "view" | "signup" }`) stored in memory or MongoDB.
+- Build `/admin/ab-results` showing views, sign-ups and conversion rate (%) for each variant.
+- Prevent direct access to `/variants/*` by redirecting those URLs to `/`.
+
+**Acceptance Criteria**
+
+- [ ] The address bar always shows `/`, never `/variants/a`.
+- [ ] A returning visitor always sees the same variant (cookie is sticky).
+- [ ] Clearing cookies and visiting about 20 times shows a roughly even split on the results page.
+- [ ] `/?variant=b` shows variant B and keeps it on the next visit.
+- [ ] README explains the difference between `NextResponse.rewrite()` and `NextResponse.redirect()`, and why a redirect would be the wrong choice here.
+
+**Bonus:** Make the split configurable with an environment variable (for example `AB_LANDING_B_PERCENT=20`).
 
 ---
 
