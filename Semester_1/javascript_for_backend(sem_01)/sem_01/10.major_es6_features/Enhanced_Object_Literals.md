@@ -68,16 +68,6 @@ const student = {
 };
 ```
 
-You can also use generator methods:
-```js
-const obj = {
-  *generate() {
-    yield 1;
-    yield 2;
-  }
-};
-```
-
 **Note:** Method shorthand creates regular methods (not arrow functions), so `this` behaves normally.
 
 ---
