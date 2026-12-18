@@ -1,710 +1,736 @@
-# DBMS – Remidial Question Bank
+# DBMS Remidial MCQs (100 Questions)
 
----
+### 1. Which lock must a transaction hold to modify a data item?
 
-**Q1. Which aggregate function calculates the average of numeric values?**
+- a) No lock
+- b) Shared lock
+- c) Foreign lock
+- d) Exclusive lock
 
-- **A.** COUNT()
-- **B.** MIN()
-- **C.** LENGTH()
-- **D.** AVG()
+### 2. Which SQL clause is used to filter rows based on a condition?
 
-**Q2. A one-to-one relationship means:**
+- a) SELECT
+- b) WHERE
+- c) GROUP BY
+- d) ORDER BY
 
-- **A.** Many entities connect to many entities
-- **B.** No entities are connected
-- **C.** One entity connects to many entities
-- **D.** One instance is associated with at most one instance on the other side
+### 3. In Two-Phase Locking (2PL), the first phase is called the:
 
-**Q3. For UNION, the two SELECT queries should generally have:**
+- a) Shrinking phase
+- b) Growing phase
+- c) Commit phase
+- d) Validation phase
 
-- **A.** No columns in common
-- **B.** Only numeric table names
-- **C.** Different numbers of columns
-- **D.** Same number of columns with compatible data types
+### 4. Which statement is used to create a view?
 
-**Q4. Which of the following is a DML command?**
+- a) NEW VIEW
+- b) MAKE VIEW
+- c) ADD VIEW
+- d) CREATE VIEW
 
-- **A.** UPDATE
-- **B.** ALTER
-- **C.** DROP
-- **D.** CREATE
+### 5. In the functional dependency X → Y, X is called the:
 
-**Q5. Which category does SELECT generally belong to?**
+- a) Determinant
+- b) Dependent
+- c) Closure
+- d) Domain
 
-- **A.** TCL
-- **B.** DQL
-- **C.** DDL
-- **D.** DCL
+### 6. In an ER diagram, an entity is represented by a:
 
-**Q6. A foreign key value usually refers to a key in:**
+- a) Rectangle
+- b) Diamond
+- c) Line
+- d) Oval
 
-- **A.** A web page
-- **B.** A text file only
-- **C.** An operating system
-- **D.** Another related table
+### 7. Which step of query processing selects the cheapest execution plan?
 
-**Q7. What does IN do when used with a subquery?**
+- a) Parsing
+- b) Query optimization
+- c) Result display
+- d) Compilation
 
-- **A.** Creates a new table
-- **B.** Changes a column name
-- **C.** Checks whether a value matches a value returned by the subquery
-- **D.** Sorts results automatically
+### 8. Which command undoes the changes made in the current transaction?
 
-**Q8. In a relational database, data is stored in:**
+- a) GRANT
+- b) COMMIT
+- c) ROLLBACK
+- d) SELECT
 
-- **A.** Text documents only
-- **B.** Trees only
-- **C.** Images
-- **D.** Tables
+### 9. The number of tuples (rows) in a relation is called its:
 
-**Q9. Which is an example of data in a college database?**
+- a) Schema
+- b) Degree
+- c) Domain
+- d) Cardinality
 
-- **A.** Student roll number
-- **B.** Keyboard
-- **C.** Monitor
-- **D.** Operating system
+### 10. A one-to-many relationship means:
 
-**Q10. Which SQL statement changes existing values in rows?**
+- a) Many entities are related to many entities only
+- b) One entity has no relationship
+- c) One entity is related to many entities
+- d) Every entity relates to exactly one entity
 
-- **A.** UPDATE
-- **B.** CREATE
-- **C.** DROP
-- **D.** GRANT
+### 11. A multivalued attribute is commonly represented in a relational database using:
 
-**Q11. Which SQL clause is used to filter rows based on a condition?**
+- a) A separate table
+- b) A SQL comment
+- c) A database user
+- d) A table name
 
-- **A.** SELECT
-- **B.** GROUP BY
-- **C.** WHERE
-- **D.** ORDER BY
+### 12. In an ER diagram, a relationship is represented by a:
 
-**Q12. Which operator can be used with a subquery that returns a single value?**
+- a) Rectangle
+- b) Diamond
+- c) Dashed line
+- d) Double oval
 
-- **A.** ALTER
-- **B.** =
-- **C.** GRANT
-- **D.** CREATE
+### 13. For the UNION operator to work, both queries must have:
 
-**Q13. Which property should a primary key have?**
+- a) The same number of rows
+- b) The same table name
+- c) The same number of columns with compatible data types
+- d) The same WHERE clause
 
-- **A.** Values unrelated to records
-- **B.** Only blank values
-- **C.** Unique values
-- **D.** Repeated values in every row
+### 14. What does ORDER BY salary DESC do?
 
-**Q14. A weak entity is represented by a:**
+- a) Removes duplicate salaries
+- b) Sorts rows from the lowest to the highest salary
+- c) Sorts rows from the highest to the lowest salary
+- d) Groups rows by salary
 
-- **A.** Single oval
-- **B.** Dashed oval
-- **C.** Double rectangle
-- **D.** Single diamond
+### 15. Which SQL operator is commonly used to search for a pattern in a string?
 
-**Q15. A many-to-many relationship between students and courses means:**
+- a) IS NULL
+- b) BETWEEN
+- c) IN
+- d) LIKE
 
-- **A.** Each course has one student only
-- **B.** A student can take many courses and a course can have many students
-- **C.** Each student takes one course only
-- **D.** Students and courses are unrelated
+### 16. A transitive dependency exists when:
 
-**Q16. Which database user usually writes queries to retrieve information?**
+- a) An attribute depends on only part of a composite key
+- b) A non-key attribute depends on another non-key attribute
+- c) Two attributes always have the same value
+- d) A table has no primary key
 
-- **A.** Compiler
-- **B.** Device driver
-- **C.** Network cable
-- **D.** End user
+### 17. Consider tables Student and Department. Which JOIN returns every student, even if the student has no matching department?
 
-**Q17. When converting a one-to-one relationship, a foreign key may be placed:**
+- a) CROSS JOIN
+- b) LEFT JOIN
+- c) INNER JOIN
+- d) SELF JOIN
 
-- **A.** Only in a third unrelated table
-- **B.** In every row of both tables
-- **C.** Never in any table
-- **D.** In either related table, depending on design
+### 18. What does DBMS stand for?
 
-**Q18. Which set operator returns rows in the first query but not in the second?**
+- a) Database Management System
+- b) Data Backup Management System
+- c) Digital Base Management Software
+- d) Data Binding Management System
 
-- **A.** INTERSECT
-- **B.** UNION
-- **C.** EXCEPT
-- **D.** JOIN
+### 19. The REVOKE command belongs to:
 
-**Q19. A multivalued attribute is commonly represented in a relational database using:**
+- a) TCL
+- b) DDL
+- c) DML
+- d) DCL
 
-- **A.** A database user
-- **B.** A table name
-- **C.** A separate table
-- **D.** A SQL comment
+### 20. Which ACID property guarantees that committed data survives a system crash?
 
-**Q20. The number of attributes in a relation is called its:**
+- a) Atomicity
+- b) Durability
+- c) Isolation
+- d) Consistency
 
-- **A.** Cardinality
-- **B.** Degree
-- **C.** Tuple count
-- **D.** Domain
+### 21. What does SELECT COUNT(*) FROM Employee; return?
 
-**Q21. Consider: SELECT department_id, COUNT(*) FROM Employee GROUP BY department_id HAVING COUNT(*) > 3; What does it return?**
+- a) The total number of rows in the table
+- b) The number of columns in the table
+- c) The sum of all salaries
+- d) Only the first row
 
-- **A.** All employees individually
-- **B.** Departments having fewer than 3 employees
-- **C.** Departments with exactly 3 employees
-- **D.** Departments having more than 3 employees
+### 22. Which SQL set operator combines results and removes duplicate rows by default?
 
-**Q22. When converting a strong entity into a relational table, its attributes generally become:**
+- a) JOIN
+- b) INTERSECT ALL
+- c) UNION
+- d) ORDER BY
 
-- **A.** Rows
-- **B.** Columns
-- **C.** Separate databases
-- **D.** Indexes only
+### 23. For R(A, B, C, D) with FDs A → B and B → C, what is the attribute closure A⁺?
 
-**Q23. In a client-server system, the client usually:**
+- a) {A, B}
+- b) {A, B, C}
+- c) {A, C, D}
+- d) {A, B, C, D}
 
-- **A.** Stores every server backup
-- **B.** Requests a service or data
-- **C.** Controls the internet
-- **D.** Replaces the database
+### 24. Which JOIN returns all rows from both tables, with NULLs where no match exists?
 
-**Q24. The set of permitted values for an attribute is called its:**
+- a) CROSS JOIN
+- b) INNER JOIN
+- c) FULL OUTER JOIN
+- d) SELF JOIN
 
-- **A.** Entity
-- **B.** Domain
-- **C.** Tuple
-- **D.** Relationship
+### 25. Which of the following is a DDL command?
 
-**Q25. A one-to-many relationship means:**
+- a) INSERT
+- b) UPDATE
+- c) CREATE
+- d) SELECT
 
-- **A.** Many entities are related to many entities only
-- **B.** Every entity relates to exactly one entity
-- **C.** One entity has no relationship
-- **D.** One entity is related to many entities
+### 26. The entity integrity rule states that:
 
-**Q26. Which PostgreSQL function converts a string to uppercase?**
+- a) Two tables cannot share a column name
+- b) A foreign key value cannot be NULL
+- c) Every table must have a view
+- d) A primary key value cannot be NULL
 
-- **A.** UPPER()
-- **B.** LOWER()
-- **C.** ROUND()
-- **D.** LENGTH()
+### 27. A relation is in BCNF when:
 
-**Q27. What does data sharing in a DBMS allow?**
+- a) It has no partial dependency only
+- b) Every attribute is atomic
+- c) Every determinant is a candidate key
+- d) It has no primary key
 
-- **A.** Tables to work without records
-- **B.** Only one user to access data
-- **C.** Data to become hardware
-- **D.** Authorized users to access common data
+### 28. Horizontal partitioning divides a table by:
 
-**Q28. Which aggregate function returns the highest value?**
+- a) Indexes
+- b) Columns
+- c) Rows
+- d) Views
 
-- **A.** LOWER()
-- **B.** MIN()
-- **C.** MAX()
-- **D.** COUNT()
+### 29. A composite attribute such as Address (street, city, pin) is converted into a table by:
 
-**Q29. Which JOIN combines rows from two tables using matching values?**
+- a) Using its component attributes as separate columns
+- b) Ignoring the attribute
+- c) Creating a separate database for it
+- d) Converting it into a view
 
-- **A.** DROP JOIN
-- **B.** INNER JOIN
-- **C.** DELETE JOIN
-- **D.** ALTER JOIN
+### 30. Consider the query: SELECT department_id, COUNT(*) FROM Employee GROUP BY department_id HAVING COUNT(*) > 3; What does it return?
 
-**Q30. When converting a one-to-many relationship into tables, the foreign key is generally placed on the:**
+- a) All employees individually
+- b) Departments having more than 3 employees
+- c) Departments having fewer than 3 employees
+- d) Departments with exactly 3 employees
 
-- **A.** Both sides in every case
-- **B.** Many side
-- **C.** One side
-- **D.** Neither side
+### 31. Which anomaly occurs when deleting one row accidentally removes other useful information?
 
-**Q31. Which of the following can be an entity in a hospital database?**
+- a) Deletion anomaly
+- b) Insertion anomaly
+- c) Update anomaly
+- d) Join anomaly
 
-- **A.** Patient's phone number
-- **B.** Patient's age
-- **C.** Patient
-- **D.** Date of birth
+### 32. A subquery is:
 
-**Q32. Which is a composite attribute?**
+- a) A type of join
+- b) A stored copy of a table
+- c) A query nested inside another query
+- d) A type of index
 
-- **A.** Gender
-- **B.** Address made up of street, city and postal code
-- **C.** StudentID
-- **D.** Age
+### 33. A situation in which two transactions each wait for a lock held by the other is called a:
 
-**Q33. What is the main purpose of a DBMS?**
+- a) Phantom read
+- b) Rollback
+- c) Commit
+- d) Deadlock
 
-- **A.** To create computer hardware
-- **B.** To compile programs
-- **C.** To store, manage and retrieve data
-- **D.** To design web pages
+### 34. A subquery that depends on a column of the outer query is called a:
 
-**Q34. When mapping a weak entity to a table, its table generally includes:**
+- a) Correlated subquery
+- b) Scalar subquery
+- c) Independent subquery
+- d) Nested view
 
-- **A.** Only a description with no key
-- **B.** The owner's key as part of its identifying key
-- **C.** No attributes
-- **D.** Only a database name
+### 35. In a three-tier architecture, the middle tier is the:
 
-**Q35. A subquery is usually enclosed within:**
+- a) Client
+- b) Database server
+- c) Application server
+- d) Web browser
 
-- **A.** Parentheses
-- **B.** Curly braces
-- **C.** Square brackets only
-- **D.** Quotation marks
+### 36. Which JOIN returns only rows that have matching values in both tables?
 
-**Q36. Which clause is used to sort the query result?**
+- a) LEFT JOIN
+- b) INNER JOIN
+- c) CROSS JOIN
+- d) RIGHT JOIN
 
-- **A.** WHERE
-- **B.** HAVING
-- **C.** ORDER BY
-- **D.** FROM
+### 37. A relation is in First Normal Form (1NF) when:
 
-**Q37. Which aggregate function returns the total number of rows?**
+- a) Every determinant is a candidate key
+- b) It has no partial dependency
+- c) It has no transitive dependency
+- d) All attributes hold atomic values
 
-- **A.** COUNT()
-- **B.** SUBSTRING()
-- **C.** LENGTH()
-- **D.** UPPER()
+### 38. Which keyword is used in a JOIN to specify the condition relating the two tables?
 
-**Q38. In an ER diagram, a relationship is represented by a:**
+- a) ON
+- b) LIMIT
+- c) DISTINCT
+- d) GROUP BY
 
-- **A.** Rectangle
-- **B.** Double oval
-- **C.** Dashed line
-- **D.** Diamond
+### 39. Which lock allows several transactions to read the same data but not modify it?
 
-**Q39. What is the main role of a database server?**
+- a) Exclusive lock
+- b) Shared lock
+- c) Foreign lock
+- d) Primary lock
 
-- **A.** To connect a keyboard
-- **B.** To display web pages only
-- **C.** To process database requests and manage data
-- **D.** To design tables on paper
+### 40. In the logical order of executing a SQL query, which clause is processed first?
 
-**Q40. Consider: SELECT name FROM Employee WHERE salary > (SELECT AVG(salary) FROM Employee); What does it return?**
+- a) ORDER BY
+- b) SELECT
+- c) FROM
+- d) HAVING
 
-- **A.** Employees earning above average salary
-- **B.** All employees in alphabetical order
-- **C.** Employees earning below average salary
-- **D.** Employees with minimum salary
+### 41. A partial dependency occurs when:
 
-**Q41. Can a table have more than one candidate key?**
+- a) Two tables share the same column
+- b) A non-key attribute depends on another non-key attribute
+- c) A non-key attribute depends on only a part of a composite primary key
+- d) A relation has no candidate key
 
-- **A.** No, never
-- **B.** Yes
-- **C.** Only if it has no rows
-- **D.** Only if it has no columns
+### 42. An attribute whose value can be calculated from another attribute, such as Age from Date of Birth, is a:
 
-**Q42. Which JOIN returns all rows from the right table and matching rows from the left table?**
+- a) Derived attribute
+- b) Composite attribute
+- c) Multivalued attribute
+- d) Key attribute
 
-- **A.** CROSS JOIN
-- **B.** LEFT JOIN
-- **C.** INNER JOIN
-- **D.** RIGHT JOIN
+### 43. Which ACID property ensures that concurrent transactions do not interfere with each other?
 
-**Q43. Which SQL statement removes selected rows from a table?**
+- a) Durability
+- b) Isolation
+- c) Atomicity
+- d) Consistency
 
-- **A.** GRANT
-- **B.** DELETE
-- **C.** CREATE
-- **D.** ALTER
+### 44. A set of one or more attributes that can uniquely identify a tuple is called a:
 
-**Q44. A subquery in the WHERE clause is commonly used to:**
+- a) Alternate key
+- b) Foreign key
+- c) Super key
+- d) Domain
 
-- **A.** Filter rows using the result of another query
-- **B.** Change table structure
-- **C.** Rename columns
-- **D.** Create a database server
+### 45. A query execution plan is:
 
-**Q45. Which SQL set operator combines results and removes duplicate rows by default?**
+- a) A backup of the database
+- b) The strategy chosen by the DBMS to execute a query
+- c) A table design diagram
+- d) A type of index
 
-- **A.** ORDER BY
-- **B.** INTERSECT ALL
-- **C.** UNION
-- **D.** JOIN
+### 46. In an ER diagram, an attribute is represented by a:
 
-**Q46. What does CONCAT('Data', 'Base') return?**
+- a) Triangle
+- b) Oval
+- c) Rectangle
+- d) Diamond
 
-- **A.** Data Base
-- **B.** BaseData
-- **C.** DataBase
-- **D.** An empty string
+### 47. Which operator checks whether a subquery returns at least one row?
 
-**Q47. Which architecture has a separate application layer between client and database server?**
+- a) DISTINCT
+- b) LIKE
+- c) BETWEEN
+- d) EXISTS
 
-- **A.** Single-table architecture
-- **B.** Three-tier architecture
-- **C.** One-column architecture
-- **D.** Flat-file architecture
+### 48. Which of the following is an example of a many-to-many relationship?
 
-**Q48. Which SQL command is used to give a user permissions on database objects?**
+- a) A citizen and their national ID
+- b) A person and their passport
+- c) A country and its capital
+- d) Students and Courses
 
-- **A.** GRANT
-- **B.** SELECT
-- **C.** INSERT
-- **D.** UPDATE
+### 49. A weak entity is represented by a:
 
-**Q49. In an ER diagram, an attribute is represented by a:**
+- a) Single oval
+- b) Double rectangle
+- c) Single diamond
+- d) Dashed oval
 
-- **A.** Oval
-- **B.** Diamond
-- **C.** Rectangle
-- **D.** Triangle
+### 50. In a LEFT JOIN, the right-table columns are shown as NULL when:
 
-**Q50. Which task is commonly performed by a Database Administrator?**
+- a) The left table has duplicate rows
+- b) Both tables are empty
+- c) No matching row exists in the right table
+- d) A primary key is used
 
-- **A.** Creating browser extensions
-- **B.** Repairing monitors
-- **C.** Managing database access and maintenance
-- **D.** Designing keyboards
+### 51. Sharding is best described as:
 
-**Q51. What does SELECT name FROM Student WHERE department_id IN (SELECT id FROM Department WHERE name='CSE') return?**
+- a) Compressing tables
+- b) Adding more CPU and RAM to one server
+- c) Horizontal partitioning of data across multiple servers
+- d) Taking backups
 
-- **A.** All departments
-- **B.** Students belonging to the CSE department
-- **C.** Students with no course
-- **D.** Only department names
+### 52. Which symbol is used for a multivalued attribute in an ER diagram?
 
-**Q52. What is the purpose of GROUP BY?**
+- a) Diamond
+- b) Dashed oval
+- c) Single oval
+- d) Double oval
 
-- **A.** To arrange rows into groups with matching values
-- **B.** To rename a database
-- **C.** To delete duplicate tables
-- **D.** To create an ER diagram
+### 53. Consider the query: SELECT name FROM Employee WHERE salary > (SELECT AVG(salary) FROM Employee); What does it return?
 
-**Q53. In a two-tier architecture, the client generally communicates directly with the:**
+- a) Employees with the minimum salary
+- b) All employees in alphabetical order
+- c) Employees earning below the average salary
+- d) Employees earning above the average salary
 
-- **A.** Email server
-- **B.** Database server
-- **C.** Operating system kernel
-- **D.** Printer
+### 54. A foreign key is used to:
 
-**Q54. Which SQL command removes a user's permission?**
+- a) Delete a database
+- b) Create a relationship between tables
+- c) Rename a column
+- d) Uniquely identify every database
 
-- **A.** REVOKE
-- **B.** GRANT
-- **C.** INSERT
-- **D.** UPDATE
+### 55. A decomposition is lossless when:
 
-**Q55. In an ER model, a real-world object about which data is stored is called:**
+- a) The original relation can be recovered by joining the decomposed relations
+- b) Some tuples are lost after decomposition
+- c) The number of tables is reduced
+- d) NULL values are added to every table
 
-- **A.** Entity
-- **B.** Domain
-- **C.** Relationship
-- **D.** Attribute
+### 56. Splitting a large table into smaller parts based on ranges of a column, such as date, is called:
 
-**Q56. In an ER diagram, an entity is represented by a:**
+- a) Normalization
+- b) Range partitioning
+- c) Denormalization
+- d) Indexing
 
-- **A.** Line
-- **B.** Oval
-- **C.** Rectangle
-- **D.** Diamond
+### 57. When a weak entity is converted into a table, its primary key is formed by:
 
-**Q57. Which operator checks whether a value matches any value in a list?**
+- a) Its partial key combined with the owner entity's primary key
+- b) Only its partial key
+- c) Only the owner entity's primary key
+- d) A newly created database
 
-- **A.** IN
-- **B.** AS
-- **C.** LIKE
-- **D.** ORDER BY
+### 58. Which clause is used to sort the query result?
 
-**Q58. A database is best described as:**
+- a) HAVING
+- b) ORDER BY
+- c) FROM
+- d) WHERE
 
-- **A.** A collection of related data
-- **B.** A computer network
-- **C.** An operating system
-- **D.** A programming language
+### 59. A shard key is used to:
 
-**Q59. Which language is used to communicate with a relational database?**
+- a) Decide which shard stores a particular row
+- b) Encrypt the data
+- c) Create an index
+- d) Join two tables
 
-- **A.** CSS
-- **B.** SQL
-- **C.** HTML
-- **D.** XML
+### 60. Adding more servers to share the load is called:
 
-**Q60. Which ER notation is commonly used for a multivalued attribute?**
+- a) Normalization
+- b) Vertical scaling
+- c) Horizontal scaling
+- d) Denormalization
 
-- **A.** Diamond
-- **B.** Double oval
-- **C.** Single line
-- **D.** Double rectangle
+### 61. Which function removes leading and trailing spaces from a string?
 
-**Q61. A key attribute in an ER diagram is usually shown by:**
+- a) TRIM()
+- b) LENGTH()
+- c) UPPER()
+- d) COUNT()
 
-- **A.** An underlined attribute name
-- **B.** A double diamond
-- **C.** A dashed oval
-- **D.** A double rectangle
+### 62. Which function converts a string to uppercase?
 
-**Q62. Which clause is used to limit rows based on a range of values?**
+- a) TRIM()
+- b) LOWER()
+- c) UPPER()
+- d) LENGTH()
 
-- **A.** DISTINCT
-- **B.** AS
-- **C.** LIKE
-- **D.** BETWEEN
+### 63. Given a relation R(A, B, C) with FDs A → B and B → C, which FD can be derived?
 
-**Q63. Which PostgreSQL function can extract part of a string?**
+- a) C → A
+- b) A → C
+- c) B → A
+- d) C → B
 
-- **A.** AVG()
-- **B.** MAX()
-- **C.** SUBSTRING()
-- **D.** COUNT()
+### 64. In a bank transfer, either both the debit and the credit happen or neither happens. Which ACID property ensures this?
 
-**Q64. Which SQL command changes the definition of a table?**
+- a) Durability
+- b) Consistency
+- c) Isolation
+- d) Atomicity
 
-- **A.** ALTER TABLE
-- **B.** INSERT INTO
-- **C.** COMMIT
-- **D.** SELECT
+### 65. In a database cluster, when one server fails and another takes over automatically, the process is called:
 
-**Q65. What is one benefit of client-server architecture?**
+- a) Failover
+- b) Sharding
+- c) Normalization
+- d) Indexing
 
-- **A.** It removes the need for a network
-- **B.** Responsibilities can be shared
-- **C.** A database cannot be accessed by clients
-- **D.** It stores data only in images
+### 66. What is the main purpose of creating an index on a table?
 
-**Q66. A relationship with its own attributes is often represented using:**
+- a) To keep a backup of data
+- b) To speed up data retrieval
+- c) To encrypt the data
+- d) To delete duplicate rows
 
-- **A.** A separate relation/table
-- **B.** A SQL comment
-- **C.** A column heading only
-- **D.** A database password
+### 67. An attribute made of smaller sub-parts, such as Name (First name, Last name), is a:
 
-**Q67. Which clause returns only unique rows in a SELECT result?**
+- a) Composite attribute
+- b) Derived attribute
+- c) Key attribute
+- d) Single-valued attribute
 
-- **A.** FROM
-- **B.** WHERE
-- **C.** ORDER BY
-- **D.** DISTINCT
+### 68. In a table, a row is also called a:
 
-**Q68. In a client-server database architecture, which component sends a request?**
+- a) Tuple
+- b) Schema
+- c) Attribute
+- d) Domain
 
-- **A.** Client
-- **B.** Compiler
-- **C.** Backup system
-- **D.** Database server
+### 69. The process of organizing data to reduce redundancy is called:
 
-**Q69. A primary key is used to:**
+- a) Indexing
+- b) Normalization
+- c) Partitioning
+- d) Sharding
 
-- **A.** Store multiple tables in one column
-- **B.** Allow duplicate values
-- **C.** Sort data automatically
-- **D.** Uniquely identify each row
+### 70. Which of the following is a DML command?
 
-**Q70. Which SQL statement creates a new table?**
+- a) ALTER
+- b) DROP
+- c) CREATE
+- d) UPDATE
 
-- **A.** SELECT TABLE
-- **B.** OPEN TABLE
-- **C.** CREATE TABLE
-- **D.** SHOW ROW
+### 71. An index that determines the physical order in which rows are stored is called a:
 
-**Q71. In a relational table, a column is also called an:**
+- a) Composite index
+- b) Non-clustered index
+- c) Clustered index
+- d) Foreign index
 
-- **A.** Tuple
-- **B.** Relationship
-- **C.** Attribute
-- **D.** Record
+### 72. Which of the following is a TCL (Transaction Control Language) command?
 
-**Q72. Which of the following is a DDL command?**
+- a) CREATE
+- b) GRANT
+- c) COMMIT
+- d) INSERT
 
-- **A.** SELECT
-- **B.** INSERT
-- **C.** UPDATE
-- **D.** CREATE
+### 73. What is a view in SQL?
 
-**Q73. Which term describes software used to create and manage databases?**
+- a) A backup file
+- b) A physical copy of a table
+- c) A type of index
+- d) A virtual table based on a SELECT query
 
-- **A.** Operating system
-- **B.** Text editor
-- **C.** Web browser
-- **D.** DBMS
+### 74. The attribute closure A⁺ is the set of:
 
-**Q74. In a JOIN condition, Employee.department_id = Department.department_id specifies:**
+- a) All tables containing A
+- b) All candidate keys of the relation
+- c) All attributes functionally determined by A
+- d) All rows containing A
 
-- **A.** How to rename tables
-- **B.** How rows from the two tables are matched
-- **C.** Which table should be deleted
-- **D.** How to create a database
+### 75. Which is the first step in query processing?
 
-**Q75. Which PostgreSQL string function returns the number of characters in a string?**
+- a) Displaying the result
+- b) Execution
+- c) Optimization
+- d) Parsing and translation
 
-- **A.** SUM()
-- **B.** ROUND()
-- **C.** LENGTH()
-- **D.** COUNT()
+### 76. The lost update problem occurs when:
 
-**Q76. Which ER notation is commonly used for a derived attribute?**
+- a) A transaction is rolled back
+- b) Two transactions update the same data and one update is overwritten
+- c) A table is dropped
+- d) An index is created
 
-- **A.** Dashed oval
-- **B.** Double diamond
-- **C.** Double rectangle
-- **D.** Solid rectangle
+### 77. A transaction that has completed successfully and whose changes are saved is in which state?
 
-**Q77. Which condition checks whether a column has no value?**
+- a) Active
+- b) Committed
+- c) Failed
+- d) Aborted
 
-- **A.** IS NULL
-- **B.** LIKE NULL
-- **C.** = NULL
-- **D.** IN NULL
+### 78. The main purpose of database clustering is:
 
-**Q78. A many-to-many relationship is commonly converted into:**
+- a) Encrypting data
+- b) Reducing the number of columns
+- c) Removing indexes
+- d) High availability and scalability
 
-- **A.** A primary key without a table
-- **B.** A separate junction table
-- **C.** A single column
-- **D.** A database view only
+### 79. A key made of two or more attributes is called a:
 
-**Q79. Which set operator returns only rows common to both query results?**
+- a) Surrogate key
+- b) Foreign key
+- c) Alternate key
+- d) Composite key
 
-- **A.** CROSS JOIN
-- **B.** UNION
-- **C.** EXCEPT
-- **D.** INTERSECT
+### 80. Which ACID property ensures that a transaction takes the database from one valid state to another?
 
-**Q80. Which set operator keeps duplicate rows when used with its ALL form?**
+- a) Isolation
+- b) Atomicity
+- c) Consistency
+- d) Durability
 
-- **A.** INTERSECT
-- **B.** UNION ALL
-- **C.** EXCEPT
-- **D.** UNION
+### 81. When converting a one-to-many relationship into tables, the foreign key is generally placed on the:
 
-**Q81. In a table, a row is also called a:**
+- a) Many side
+- b) One side
+- c) Neither side
+- d) Both sides in every case
 
-- **A.** Schema
-- **B.** Tuple
-- **C.** Domain
-- **D.** Attribute
+### 82. In vertical partitioning, a table is divided by:
 
-**Q82. Which is an advantage of using a DBMS?**
+- a) Users
+- b) Rows
+- c) Keys
+- d) Columns
 
-- **A.** Data redundancy is always increased
-- **B.** Data can be managed in an organized way
-- **C.** Only one user can access data
-- **D.** Data cannot be shared
+### 83. Table A has 4 rows and table B has 5 rows. How many rows does A CROSS JOIN B return?
 
-**Q83. Which SQL statement adds a new row to a table?**
+- a) 4
+- b) 9
+- c) 5
+- d) 20
 
-- **A.** GRANT
-- **B.** DROP TABLE
-- **C.** ALTER TABLE
-- **D.** INSERT INTO
+### 84. Which data structure is most commonly used to implement database indexes?
 
-**Q84. Which SQL command is used to retrieve data from a table?**
+- a) B-tree
+- b) Stack
+- c) Queue
+- d) Linked list
 
-- **A.** UPDATE
-- **B.** DELETE
-- **C.** INSERT
-- **D.** SELECT
+### 85. In a two-tier architecture, the client generally communicates directly with the:
 
-**Q85. A relationship between Student and Course can be named:**
+- a) Database server
+- b) Operating system kernel
+- c) Email server
+- d) Printer
 
-- **A.** Enrolls
-- **B.** StudentName
-- **C.** CourseCode
-- **D.** StudentAge
+### 86. The number of entity sets participating in a relationship is called its:
 
-**Q86. A candidate key selected to identify rows is called the:**
+- a) Schema
+- b) Cardinality
+- c) Domain
+- d) Degree
 
-- **A.** Foreign key
-- **B.** Duplicate key
-- **C.** Primary key
-- **D.** Non-key attribute
+### 87. Which set operator returns rows from the first query that are not present in the second query?
 
-**Q87. What is the result of SELECT UPPER('hello')?**
+- a) UNION
+- b) INTERSECT
+- c) EXCEPT
+- d) UNION ALL
 
-- **A.** An empty string
-- **B.** hello
-- **C.** HELLO
-- **D.** Hello
+### 88. Transaction T1 reads data written by T2 before T2 commits, and T2 later rolls back. This problem is called a:
 
-**Q88. Which SQL operator is commonly used to search for a pattern in a string?**
+- a) Deadlock
+- b) Lost update
+- c) Phantom read
+- d) Dirty read
 
-- **A.** BETWEEN
-- **B.** IN
-- **C.** LIKE
-- **D.** IS NULL
+### 89. Which keyword removes duplicate rows from a query result?
 
-**Q89. A foreign key is used to:**
+- a) LIMIT
+- b) UNIQUE
+- c) REMOVE
+- d) DISTINCT
 
-- **A.** Create a relationship between tables
-- **B.** Delete a database
-- **C.** Uniquely identify every database
-- **D.** Rename a column
+### 90. A key attribute in an ER diagram is usually shown by:
 
-**Q90. Which JOIN returns every possible combination of rows from two tables?**
+- a) A double rectangle
+- b) A dashed oval
+- c) An underlined attribute name
+- d) A double diamond
 
-- **A.** CROSS JOIN
-- **B.** LEFT JOIN
-- **C.** INNER JOIN
-- **D.** RIGHT JOIN
+### 91. Upgrading a single server with more CPU and RAM is called:
 
-**Q91. The number of rows in a relation is commonly called its:**
+- a) Vertical scaling
+- b) Horizontal scaling
+- c) Sharding
+- d) Replication
 
-- **A.** Attribute count
-- **B.** Cardinality
-- **C.** Domain
-- **D.** Degree
+### 92. Which statement about database indexes is correct?
 
-**Q92. Which PostgreSQL function converts a string to lowercase?**
+- a) They speed up SELECT queries but may slow down INSERT and UPDATE
+- b) They slow down SELECT queries but speed up INSERT
+- c) They always reduce the storage space used
+- d) A table can have only one index
 
-- **A.** COUNT()
-- **B.** UPPER()
-- **C.** SUM()
-- **D.** LOWER()
+### 93. A self join is a join in which:
 
-**Q93. A relation in the relational model is commonly represented as a:**
+- a) A table is deleted
+- b) Two databases are joined
+- c) Only unmatched rows are returned
+- d) A table is joined with itself
 
-- **A.** Flowchart
-- **B.** Table
-- **C.** Network cable
-- **D.** Program
+### 94. A relation is in Third Normal Form (3NF) when it is in 2NF and has no:
 
-**Q94. A self join is a join in which:**
+- a) Transitive dependency
+- b) Partial dependency
+- c) Primary key
+- d) Foreign key
 
-- **A.** Only unmatched rows are returned
-- **B.** A table is deleted
-- **C.** Two databases are joined
-- **D.** A table is joined with itself
+### 95. When converting a strong entity into a relational table, its attributes generally become:
 
-**Q95. Who is responsible for managing and maintaining a database system?**
+- a) Separate databases
+- b) Rows
+- c) Indexes only
+- d) Columns
 
-- **A.** Compiler
-- **B.** End user
-- **C.** Web browser
-- **D.** Database Administrator
+### 96. A many-to-many relationship is commonly converted into:
 
-**Q96. Which JOIN returns every student, even if the student has no matching department?**
+- a) A separate junction table
+- b) A single column
+- c) A database view only
+- d) A primary key without a table
 
-- **A.** CROSS JOIN
-- **B.** INNER JOIN
-- **C.** LEFT JOIN
-- **D.** SELF JOIN
+### 97. Which command makes the changes of a transaction permanent?
 
-**Q97. Which JOIN returns only rows that have matching values in both tables?**
+- a) ROLLBACK
+- b) COMMIT
+- c) SAVEPOINT
+- d) SET
 
-- **A.** LEFT JOIN
-- **B.** INNER JOIN
-- **C.** RIGHT JOIN
-- **D.** CROSS JOIN
+### 98. A relation is in Second Normal Form (2NF) when it is in 1NF and has no:
 
-**Q98. Which SQL command removes a table definition?**
+- a) Partial dependency
+- b) Transitive dependency
+- c) Composite attribute
+- d) Candidate key
 
-- **A.** DELETE FROM
-- **B.** DROP TABLE
-- **C.** UPDATE
-- **D.** SELECT
+### 99. A primary key is used to:
 
-**Q99. Which of the following is an example of a DBMS?**
+- a) Allow duplicate values
+- b) Store multiple tables in one column
+- c) Uniquely identify each row
+- d) Sort data automatically
 
-- **A.** PostgreSQL
-- **B.** Google Chrome
-- **C.** Windows Explorer
-- **D.** MS Word
+### 100. Which command is used to modify the structure of an existing table?
 
-**Q100. Which is an attribute of a Student entity?**
+- a) UPDATE
+- b) ALTER
+- c) SELECT
+- d) INSERT
 
-- **A.** Student-Course
-- **B.** EnrollsIn
-- **C.** Department-Student
-- **D.** StudentName
+## Answer Key
 
----
+<details>
+<summary>Show answers</summary>
 
-# Answer Key
+| Q | Ans | Q | Ans | Q | Ans | Q | Ans |
+|---|---|---|---|---|---|---|---|
+| 1 | d | 26 | d | 51 | c | 76 | b |
+| 2 | b | 27 | c | 52 | d | 77 | b |
+| 3 | b | 28 | c | 53 | d | 78 | d |
+| 4 | d | 29 | a | 54 | b | 79 | d |
+| 5 | a | 30 | b | 55 | a | 80 | c |
+| 6 | a | 31 | a | 56 | b | 81 | a |
+| 7 | b | 32 | c | 57 | a | 82 | d |
+| 8 | c | 33 | d | 58 | b | 83 | d |
+| 9 | d | 34 | a | 59 | a | 84 | a |
+| 10 | c | 35 | c | 60 | c | 85 | a |
+| 11 | a | 36 | b | 61 | a | 86 | d |
+| 12 | b | 37 | d | 62 | c | 87 | c |
+| 13 | c | 38 | a | 63 | b | 88 | d |
+| 14 | c | 39 | b | 64 | d | 89 | d |
+| 15 | d | 40 | c | 65 | a | 90 | c |
+| 16 | b | 41 | c | 66 | b | 91 | a |
+| 17 | b | 42 | a | 67 | a | 92 | a |
+| 18 | a | 43 | b | 68 | a | 93 | d |
+| 19 | d | 44 | c | 69 | b | 94 | a |
+| 20 | b | 45 | b | 70 | d | 95 | d |
+| 21 | a | 46 | b | 71 | c | 96 | a |
+| 22 | c | 47 | d | 72 | c | 97 | b |
+| 23 | b | 48 | d | 73 | d | 98 | a |
+| 24 | c | 49 | b | 74 | c | 99 | c |
+| 25 | c | 50 | c | 75 | d | 100 | b |
 
-**1. D** | **2. D** | **3. D** | **4. A** | **5. B** | **6. D** | **7. C** | **8. D** | **9. A** | **10. A**| **11. C** | **12. B** | **13. C** | **14. C** | **15. B** | **16. D** | **17. D** | **18. C** | **19. C** | **20. B** | **21. D** | **22. B** | **23. B** | **24. B** | **25. D** | **26. A** | **27. D** | **28. C** | **29. B** | **30. B**
-| **31. C** | **32. B** | **33. C** | **34. B** | **35. A** | **36. C** | **37. A** | **38. D** | **39. C** | **40. A** | **41. B** | **42. D** | **43. B** | **44. A** | **45. C** | **46. C** | **47. B** | **48. A** | **49. A** | **50. C** | **51. B** | **52. A** | **53. B** | **54. A** | **55. A** | **56. C** | **57. A** | **58. A** | **59. B** | **60. B** | **61. A** | **62. D** | **63. C** | **64. A** | **65. B** | **66. A** | **67. D** | **68. A** | **69. D** | **70. C** | **71. C** | **72. D** | **73. D** | **74. B** | **75. C** | **76. A** | **77. A** | **78. B** | **79. D** | **80. B** | **81. B** | **82. B** | **83. D** | **84. D** | **85. A** | **86. C** | **87. C** | **88. C** | **89. A** | **90. A** | **91. B** | **92. D** | **93. B** | **94. D** | **95. D** | **96. C** | **97. B** | **98. B** | **99. A** | **100. D**
+</details>
