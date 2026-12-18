@@ -110,3 +110,5 @@
     1. Write an SQL query to calculate the average salary of each department.
     2. Write an SQL query to retrieve employees whose salary is greater than the average salary of their respective departments.
     3. Explain how a correlated subquery works in the above query.
+
+26. What is Concurrency control in DBMS? Explain shared locks and exclusive locks with suitable examples. Also describe how locking helps maintain data consistency. 
