@@ -9,34 +9,7 @@
 
 **Answer: (A)** React
 
-**2.** Which company created and maintains Next.js?
-
-- (A) Microsoft
-- (B) Google
-- (C) Meta
-- (D) Vercel
-
-**Answer: (D)** Vercel
-
-**3.** React is best described as a:
-
-- (A) CSS framework
-- (B) JavaScript library for building user interfaces
-- (C) database management system
-- (D) full-stack web framework
-
-**Answer: (B)** JavaScript library for building user interfaces
-
-**4.** Next.js is best described as a:
-
-- (A) CSS library for styling components
-- (B) NoSQL database
-- (C) React framework for building full-stack web applications
-- (D) testing tool for React apps
-
-**Answer: (C)** React framework for building full-stack web applications
-
-**5.** What is the main SEO problem of a traditional React single-page application (SPA)?
+**2.** What is the main SEO problem of a traditional React single-page application (SPA)?
 
 - (A) It cannot use JavaScript
 - (B) It cannot run in the browser
@@ -45,7 +18,7 @@
 
 **Answer: (D)** The first HTML sent to the browser is almost empty
 
-**6.** Which of the following is **not** a built-in feature of Next.js?
+**3.** Which of the following is **not** a built-in feature of Next.js?
 
 - (A) A built-in database
 - (B) File-based routing
@@ -54,7 +27,7 @@
 
 **Answer: (A)** A built-in database
 
-**7.** Which command creates a new Next.js project?
+**4.** Which command creates a new Next.js project?
 
 - (A) `npx next new`
 - (B) `npm install next-app`
@@ -63,7 +36,7 @@
 
 **Answer: (C)** `npx create-next-app@latest`
 
-**8.** Which command starts the Next.js development server?
+**5.** Which command starts the Next.js development server?
 
 - (A) `npm run build`
 - (B) `npm run dev`
@@ -72,7 +45,7 @@
 
 **Answer: (B)** `npm run dev`
 
-**9.** On which port does the Next.js development server run by default?
+**6.** On which port does the Next.js development server run by default?
 
 - (A) 5173
 - (B) 4200
@@ -81,7 +54,7 @@
 
 **Answer: (C)** 3000
 
-**10.** Which command creates an optimized production build of a Next.js app?
+**7.** Which command creates an optimized production build of a Next.js app?
 
 - (A) `npm run prod`
 - (B) `npm run build`
@@ -90,16 +63,7 @@
 
 **Answer: (B)** `npm run build`
 
-**11.** Which command runs the production server after the app has been built?
-
-- (A) `npm run dev`
-- (B) `npm run preview`
-- (C) `npm run build`
-- (D) `npm start`
-
-**Answer: (D)** `npm start`
-
-**12.** Which folder is used to serve static files such as images and the favicon?
+**8.** Which folder is used to serve static files such as images and the favicon?
 
 - (A) `public/`
 - (B) `assets/`
@@ -108,7 +72,16 @@
 
 **Answer: (A)** `public/`
 
-**13.** Which file is used to configure Next.js settings for a project?
+**9.** A file stored at `public/logo.png` is accessed in the browser at:
+
+- (A) `/public/logo.png`
+- (B) `/assets/logo.png`
+- (C) `/static/logo.png`
+- (D) `/logo.png`
+
+**Answer: (D)** `/logo.png`
+
+**10.** Which file is used to configure Next.js settings for a project?
 
 - (A) `next.config.ts`
 - (B) `package.json`
@@ -117,7 +90,7 @@
 
 **Answer: (A)** `next.config.ts`
 
-**14.** Where are environment variables for local development usually stored?
+**11.** Where are environment variables for local development usually stored?
 
 - (A) `tsconfig.json`
 - (B) `next.config.ts`
@@ -126,7 +99,16 @@
 
 **Answer: (C)** `.env.local`
 
-**15.** Which folder name creates a dynamic route for a product page such as `/products/101`?
+**12.** Which environment variable should remain server-only?
+
+- (A) `NEXT_PUBLIC_DATABASE_URL`
+- (B) `NEXT_PUBLIC_API_KEY`
+- (C) `NEXT_PUBLIC_API_URL`
+- (D) `DATABASE_URL`
+
+**Answer: (D)** `DATABASE_URL`
+
+**13.** Which folder name creates a dynamic route for a product page such as `/products/101`?
 
 - (A) `products/{id}`
 - (B) `products/(id)`
@@ -135,7 +117,7 @@
 
 **Answer: (D)** `products/[id]`
 
-**16.** Which file makes a route segment publicly accessible as a page?
+**14.** Which file makes a route segment publicly accessible as a page?
 
 - (A) `loading.tsx`
 - (B) `page.tsx`
@@ -144,7 +126,7 @@
 
 **Answer: (B)** `page.tsx`
 
-**17.** The file `app/about/page.tsx` is shown at which URL?
+**15.** The file `app/about/page.tsx` is shown at which URL?
 
 - (A) `/pages/about`
 - (B) `/about`
@@ -153,16 +135,7 @@
 
 **Answer: (B)** `/about`
 
-**18.** Which URL is matched by `app/blog/[slug]/page.tsx`?
-
-- (A) `/blog/hello-world`
-- (B) `/hello-world`
-- (C) `/blog/2024/hello-world`
-- (D) `/blog`
-
-**Answer: (A)** `/blog/hello-world`
-
-**19.** What is the syntax of a catch-all route segment?
+**16.** What is the syntax of a catch-all route segment?
 
 - (A) `@slug`
 - (B) `(slug)`
@@ -171,7 +144,7 @@
 
 **Answer: (D)** `[...slug]`
 
-**20.** What is the syntax of an optional catch-all route segment?
+**17.** What is the syntax of an optional catch-all route segment?
 
 - (A) `[slug?]`
 - (B) `((slug))`
@@ -180,7 +153,7 @@
 
 **Answer: (C)** `[[...slug]]`
 
-**21.** Which URL is matched by `app/docs/[[...slug]]/page.tsx` but **not** by `app/docs/[...slug]/page.tsx`?
+**18.** Which URL is matched by `app/docs/[[...slug]]/page.tsx` but **not** by `app/docs/[...slug]/page.tsx`?
 
 - (A) `/docs`
 - (B) `/docs/a/b/c`
@@ -189,7 +162,7 @@
 
 **Answer: (A)** `/docs`
 
-**22.** For the URL `/shop/a/b/c` and the route `app/shop/[...slug]/page.tsx`, what is the value of `slug`?
+**19.** For the URL `/shop/a/b/c` and the route `app/shop/[...slug]/page.tsx`, what is the value of `slug`?
 
 - (A) `["shop", "a", "b", "c"]`
 - (B) `"c"`
@@ -198,7 +171,16 @@
 
 **Answer: (D)** `["a", "b", "c"]`
 
-**23.** What is the syntax of a route group?
+**20.** Which route matches `/docs/react/hooks`?
+
+- (A) `app/docs/react/page.tsx`
+- (B) `app/docs/[slug]/page.tsx`
+- (C) `app/docs/page.tsx`
+- (D) `app/docs/[...slug]/page.tsx`
+
+**Answer: (D)** `app/docs/[...slug]/page.tsx`
+
+**21.** What is the syntax of a route group?
 
 - (A) `@marketing`
 - (B) `(marketing)`
@@ -207,7 +189,7 @@
 
 **Answer: (B)** `(marketing)`
 
-**24.** What is the main purpose of a route group?
+**22.** What is the main purpose of a route group?
 
 - (A) To create a dynamic segment
 - (B) To hide pages from search engines
@@ -216,16 +198,16 @@
 
 **Answer: (C)** To organize routes without changing the URL
 
-**25.** Which folder name creates a private folder that is not routable?
+**23.** A project has the file `app/(shop)/cart/page.tsx`. At which URL is this page shown?
 
-- (A) `[components]`
-- (B) `(components)`
-- (C) `_components`
-- (D) `@components`
+- (A) `/(shop)/cart`
+- (B) `/shop`
+- (C) `/cart`
+- (D) `/shop/cart`
 
-**Answer: (C)** `_components`
+**Answer: (C)** `/cart`
 
-**26.** Which component is used for client-side navigation between pages?
+**24.** Which component is used for client-side navigation between pages?
 
 - (A) `<Navigate>`
 - (B) `<a>`
@@ -234,7 +216,7 @@
 
 **Answer: (D)** `<Link>`
 
-**27.** The `<Link>` component is imported from:
+**25.** The `<Link>` component is imported from:
 
 - (A) `next/router`
 - (B) `next/link`
@@ -242,6 +224,24 @@
 - (D) `next/navigation`
 
 **Answer: (B)** `next/link`
+
+**26.** Which `useRouter()` method navigates without adding a history entry?
+
+- (A) `router.back()`
+- (B) `router.refresh()`
+- (C) `router.push()`
+- (D) `router.replace()`
+
+**Answer: (D)** `router.replace()`
+
+**27.** Which hook reads the current URL path in an App Router Client Component?
+
+- (A) `useSearchParams()`
+- (B) `useRouter()`
+- (C) `usePathname()`
+- (D) `useParams()`
+
+**Answer: (C)** `usePathname()`
 
 **28.** Which file is required in every App Router project and must contain the `<html>` and `<body>` tags?
 
@@ -261,16 +261,7 @@
 
 **Answer: (B)** `children`
 
-**30.** What must the root layout contain?
-
-- (A) Only a `<head>` tag
-- (B) A `<div id="root">` element
-- (C) A `<main>` tag only
-- (D) The `<html>` and `<body>` tags
-
-**Answer: (D)** The `<html>` and `<body>` tags
-
-**31.** When a user moves between two pages that share a layout, the layout:
+**30.** When a user moves between two pages that share a layout, the layout:
 
 - (A) Loses all its state
 - (B) Is fully reloaded from the server
@@ -279,7 +270,7 @@
 
 **Answer: (C)** Keeps its state and is not re-mounted
 
-**32.** Which file is similar to a layout but is re-mounted on every navigation?
+**31.** Which file is similar to a layout but is re-mounted on every navigation?
 
 - (A) `template.tsx`
 - (B) `page.tsx`
@@ -288,7 +279,7 @@
 
 **Answer: (A)** `template.tsx`
 
-**33.** Where should a layout that applies only to the `/dashboard` section be created?
+**32.** Where should a layout that applies only to the `/dashboard` section be created?
 
 - (A) `app/dashboard/page.tsx`
 - (B) `app/dashboard/layout.tsx`
@@ -297,16 +288,7 @@
 
 **Answer: (B)** `app/dashboard/layout.tsx`
 
-**34.** How is a nested layout combined with its parent layout?
-
-- (A) The parent layout is ignored
-- (B) Both layouts are shown side by side
-- (C) The nested layout replaces the root layout
-- (D) The nested layout is wrapped inside the parent layout
-
-**Answer: (D)** The nested layout is wrapped inside the parent layout
-
-**35.** In the App Router, components are by default:
+**33.** In the App Router, components are by default:
 
 - (A) Web Components
 - (B) Client Components
@@ -315,7 +297,7 @@
 
 **Answer: (C)** Server Components
 
-**36.** Which directive must be written at the top of a file to make it a Client Component?
+**34.** Which directive must be written at the top of a file to make it a Client Component?
 
 - (A) `"use client"`
 - (B) `"use strict"`
@@ -324,16 +306,7 @@
 
 **Answer: (A)** `"use client"`
 
-**37.** Where must the `"use client"` directive be written?
-
-- (A) Inside the component's return statement
-- (B) In `next.config.ts`
-- (C) At the top of the file, before the imports
-- (D) At the end of the file
-
-**Answer: (C)** At the top of the file, before the imports
-
-**38.** Which of these can be used **only** in a Client Component?
+**35.** Which of these can be used **only** in a Client Component?
 
 - (A) Importing another component
 - (B) `useState`
@@ -342,7 +315,7 @@
 
 **Answer: (B)** `useState`
 
-**39.** Which of these is allowed in a Server Component but **not** in a Client Component?
+**36.** Which of these is allowed in a Server Component but **not** in a Client Component?
 
 - (A) Making the component `async` and using `await` to fetch data
 - (B) Using an `onClick` handler
@@ -351,16 +324,7 @@
 
 **Answer: (A)** Making the component `async` and using `await` to fetch data
 
-**40.** Where do Server Components run?
-
-- (A) In a service worker
-- (B) Only on the user's device
-- (C) Only in the browser
-- (D) Only on the server
-
-**Answer: (D)** Only on the server
-
-**41.** What is a main benefit of Server Components?
+**37.** What is a main benefit of Server Components?
 
 - (A) Less JavaScript is sent to the browser
 - (B) They can handle click events
@@ -369,7 +333,7 @@
 
 **Answer: (A)** Less JavaScript is sent to the browser
 
-**42.** Which type of component can safely use secret API keys and access the database directly?
+**38.** Which type of component can safely use secret API keys and access the database directly?
 
 - (A) Client Component
 - (B) Neither
@@ -378,16 +342,7 @@
 
 **Answer: (C)** Server Component
 
-**43.** Which browser API can be used **only** in a Client Component?
-
-- (A) The `fs` module
-- (B) `cookies()` from `next/headers`
-- (C) `headers()` from `next/headers`
-- (D) `localStorage`
-
-**Answer: (D)** `localStorage`
-
-**44.** When a file has `"use client"`, the components it imports:
+**39.** When a file has `"use client"`, the components it imports:
 
 - (A) Stay Server Components
 - (B) Also become part of the client bundle
@@ -396,7 +351,34 @@
 
 **Answer: (B)** Also become part of the client bundle
 
-**45.** Which special file shows a fallback UI while a route segment is loading?
+**40.** Which value can be passed as a serializable prop from a Server Component to a Client Component?
+
+- (A) A server function
+- (B) A live database connection
+- (C) A private API key string
+- (D) A product object
+
+**Answer: (D)** A product object
+
+**41.** How can a Server Component be rendered inside a Client Component?
+
+- (A) It is not possible in any way
+- (B) By passing it as `children` or another prop
+- (C) By using `useEffect`
+- (D) By importing it directly inside the client file
+
+**Answer: (B)** By passing it as `children` or another prop
+
+**42.** A page fetches product data on the server, but only its cart button needs interaction. What is the best approach?
+
+- (A) Make the entire page a Client Component
+- (B) Make every component a Client Component and fetch data on the server
+- (C) Move all data fetching to the browser and render the component on the server
+- (D) Keep the page on the server and the button on the client
+
+**Answer: (D)** Keep the page on the server and the button on the client
+
+**43.** Which special file shows a fallback UI while a route segment is loading?
 
 - (A) `suspense.tsx`
 - (B) `loading.tsx`
@@ -405,7 +387,7 @@
 
 **Answer: (B)** `loading.tsx`
 
-**46.** Which function is called inside a Server Component to show the 404 page when data is not found?
+**44.** Which function is called inside a Server Component to show the 404 page when data is not found?
 
 - (A) `error()`
 - (B) `throw404()`
@@ -414,7 +396,16 @@
 
 **Answer: (C)** `notFound()`
 
-**47.** The `error.tsx` file must be a:
+**45.** A product request returns a non-OK response because the product does not exist. What is the recommended way to handle it?
+
+- (A) Display `loading.tsx` until the request succeeds
+- (B) Return an empty product object and render the page
+- (C) Call `notFound()` to display the nearest `not-found.tsx` UI
+- (D) Throw an error so `error.tsx` handles the missing product
+
+**Answer: (C)** Call `notFound()` to display the nearest `not-found.tsx` UI
+
+**46.** The `error.tsx` file must be a:
 
 - (A) Server Component
 - (B) Route Handler
@@ -423,7 +414,7 @@
 
 **Answer: (D)** Client Component
 
-**48.** Which props does an `error.tsx` component receive?
+**47.** Which props does an `error.tsx` component receive?
 
 - (A) `error` and `reset`
 - (B) `children` and `slot`
@@ -432,7 +423,7 @@
 
 **Answer: (A)** `error` and `reset`
 
-**49.** What does the `reset()` function in `error.tsx` do?
+**48.** What does the `reset()` function in `error.tsx` do?
 
 - (A) Logs the user out
 - (B) Reloads the whole browser window
@@ -440,6 +431,15 @@
 - (D) Clears all cached data
 
 **Answer: (C)** Tries to render the route segment again
+
+**49.** An `error.tsx` file is placed inside `app/dashboard/`. Which errors does it catch?
+
+- (A) Only errors in API routes
+- (B) Errors in the whole application, including the root layout
+- (C) Errors in the dashboard segment and its child segments
+- (D) Only errors in the root layout
+
+**Answer: (C)** Errors in the dashboard segment and its child segments
 
 **50.** Which file handles errors that happen in the root layout?
 
@@ -468,7 +468,16 @@
 
 **Answer: (A)** `fallback`
 
-**53.** How is data fetched in a Server Component?
+**53.** A product page fetches reviews inside an `async` Server Component wrapped in `<Suspense>`. Product details are outside the boundary. What happens if reviews take longer to load?
+
+- (A) The entire page waits until reviews finish
+- (B) The fallback appears while the product details render independently
+- (C) The `loading.tsx` file automatically replaces only the reviews
+- (D) The `error.tsx` fallback replaces the product details
+
+**Answer: (B)** The fallback appears while the product details render independently
+
+**54.** How is data fetched in a Server Component?
 
 - (A) By making the component `async` and using `await`
 - (B) By using `componentDidMount`
@@ -477,7 +486,16 @@
 
 **Answer: (A)** By making the component `async` and using `await`
 
-**54.** Which function is used to pre-render dynamic routes at build time?
+**55.** A page needs data from three independent APIs. Which method runs these requests in parallel and avoids a request waterfall?
+
+- (A) `useEffect()`
+- (B) `setTimeout()`
+- (C) Several `await` statements one after another
+- (D) `Promise.all()`
+
+**Answer: (D)** `Promise.all()`
+
+**56.** Which function is used to pre-render dynamic routes at build time?
 
 - (A) `revalidatePath`
 - (B) `getServerSideProps`
@@ -486,7 +504,7 @@
 
 **Answer: (C)** `generateStaticParams`
 
-**55.** Which rendering method builds the page in the browser using JavaScript?
+**57.** Which rendering method builds the page in the browser using JavaScript?
 
 - (A) SSR
 - (B) ISR
@@ -495,7 +513,7 @@
 
 **Answer: (D)** CSR
 
-**56.** Which rendering method regenerates a static page in the background after a set amount of time?
+**58.** Which rendering method regenerates a static page in the background after a set amount of time?
 
 - (A) SSG
 - (B) ISR
@@ -504,7 +522,7 @@
 
 **Answer: (B)** ISR
 
-**57.** In Server-Side Rendering (SSR), the HTML is generated:
+**59.** In Server-Side Rendering (SSR), the HTML is generated:
 
 - (A) On the server for every request
 - (B) Only when the cache is cleared
@@ -513,7 +531,7 @@
 
 **Answer: (A)** On the server for every request
 
-**58.** In Static Site Generation (SSG), the HTML is generated:
+**60.** In Static Site Generation (SSG), the HTML is generated:
 
 - (A) On every request
 - (B) Only after the user logs in
@@ -522,7 +540,7 @@
 
 **Answer: (D)** At build time
 
-**59.** Which rendering method is best for a blog post that rarely changes?
+**61.** Which rendering method is best for a blog post that rarely changes?
 
 - (A) CSR
 - (B) Rendering on every request
@@ -531,7 +549,7 @@
 
 **Answer: (C)** SSG
 
-**60.** Which rendering method is best for a user dashboard that shows personal data on every request?
+**62.** Which rendering method is best for a user dashboard that shows personal data on every request?
 
 - (A) SSG
 - (B) SSR
@@ -540,7 +558,7 @@
 
 **Answer: (B)** SSR
 
-**61.** Which rendering method is best for a large product catalog whose prices change every few minutes?
+**63.** Which rendering method is best for a large product catalog whose prices change every few minutes?
 
 - (A) ISR
 - (B) Rendering only at build time
@@ -549,7 +567,16 @@
 
 **Answer: (A)** ISR
 
-**62.** Which of these makes a route dynamically rendered?
+**64.** With ISR, what does the first visitor see after the revalidation time has passed?
+
+- (A) An error page
+- (B) A blank page until the new one is ready
+- (C) The loading page until the build finishes
+- (D) The old page, while a new one is generated in the background
+
+**Answer: (D)** The old page, while a new one is generated in the background
+
+**65.** Which of these makes a route dynamically rendered?
 
 - (A) Importing a component
 - (B) Using `next/image`
@@ -558,7 +585,7 @@
 
 **Answer: (D)** Calling `cookies()`
 
-**63.** What does `export const dynamic = "force-dynamic"` do?
+**66.** What does `export const dynamic = "force-dynamic"` do?
 
 - (A) Disables the route
 - (B) Renders the route only at build time
@@ -567,16 +594,7 @@
 
 **Answer: (C)** Renders the route on every request
 
-**64.** What does `export const dynamic = "force-static"` do?
-
-- (A) Turns the page into a Client Component
-- (B) Forces the route to be rendered statically
-- (C) Forces the route to be rendered on every request
-- (D) Removes the page from the build
-
-**Answer: (B)** Forces the route to be rendered statically
-
-**65.** Which export regenerates a page at most once every 60 seconds?
+**67.** Which export regenerates a page at most once every 60 seconds?
 
 - (A) `export const dynamic = 60`
 - (B) `export const refresh = 60`
@@ -585,7 +603,7 @@
 
 **Answer: (D)** `export const revalidate = 60`
 
-**66.** Which function clears the cached data of a specific path on demand?
+**68.** Which function clears the cached data of a specific path on demand?
 
 - (A) `clearCache()`
 - (B) `revalidatePath()`
@@ -594,7 +612,7 @@
 
 **Answer: (B)** `revalidatePath()`
 
-**67.** Which caching layer removes duplicate `fetch` calls with the same URL and options during a single server render?
+**69.** Which caching layer removes duplicate `fetch` calls with the same URL and options during a single server render?
 
 - (A) Request Memoization
 - (B) Data Cache
@@ -603,7 +621,7 @@
 
 **Answer: (A)** Request Memoization
 
-**68.** What does `revalidateTag()` do?
+**70.** What does `revalidateTag()` do?
 
 - (A) Clears every cache in the app
 - (B) Clears the cache of a single path
@@ -612,7 +630,16 @@
 
 **Answer: (C)** Clears the cached data of all fetch requests with a given tag
 
-**69.** How is a tag added to a `fetch` request?
+**71.** Which method refreshes the current route's server data from a Client Component?
+
+- (A) `window.cache.clear()`
+- (B) `router.refresh()`
+- (C) `revalidate()`
+- (D) `router.reset()`
+
+**Answer: (B)** `router.refresh()`
+
+**72.** How is a tag added to a `fetch` request?
 
 - (A) `fetch(url, { tags: ["products"] })`
 - (B) `fetch(url, { revalidate: "products" })`
@@ -621,7 +648,7 @@
 
 **Answer: (D)** `fetch(url, { next: { tags: ["products"] } })`
 
-**70.** Which `fetch` option skips the cache and fetches fresh data on every request?
+**73.** Which `fetch` option skips the cache and fetches fresh data on every request?
 
 - (A) `cache: "default-store"`
 - (B) `cache: "no-store"`
@@ -630,16 +657,7 @@
 
 **Answer: (B)** `cache: "no-store"`
 
-**71.** Which `fetch` option always uses cached data when it is available?
-
-- (A) `cache: "reload"`
-- (B) `cache: "skip"`
-- (C) `cache: "force-cache"`
-- (D) `cache: "no-store"`
-
-**Answer: (C)** `cache: "force-cache"`
-
-**72.** How do you make a single `fetch` request revalidate every hour?
+**74.** How do you make a single `fetch` request revalidate every hour?
 
 - (A) `fetch(url, { next: { revalidate: 3600 } })`
 - (B) `fetch(url, { expire: 3600 })`
@@ -648,7 +666,16 @@
 
 **Answer: (A)** `fetch(url, { next: { revalidate: 3600 } })`
 
-**73.** What does the Data Cache store?
+**75.** A route contains a `fetch` configured with `next: { revalidate: 60 }`. What does this setting mean?
+
+- (A) The entire application rebuilds every 60 seconds
+- (B) The data is guaranteed to refresh exactly every 60 seconds before any request
+- (C) The cached data is revalidated periodically, with a 60-second interval
+- (D) The fetch result is never stored in the Data Cache
+
+**Answer: (C)** The cached data is revalidated periodically, with a 60-second interval
+
+**76.** What does the Data Cache store?
 
 - (A) Session cookies
 - (B) Results of `fetch` requests across requests and deployments
@@ -657,7 +684,7 @@
 
 **Answer: (B)** Results of `fetch` requests across requests and deployments
 
-**74.** What does the Full Route Cache store?
+**77.** What does the Full Route Cache store?
 
 - (A) Environment variables
 - (B) Only images
@@ -666,7 +693,7 @@
 
 **Answer: (D)** The rendered HTML and RSC payload of static routes on the server
 
-**75.** What does the Client Router Cache store?
+**78.** What does the Client Router Cache store?
 
 - (A) Fetch results across deployments
 - (B) Images on a CDN
@@ -675,7 +702,16 @@
 
 **Answer: (C)** Visited route segments in the browser's memory
 
-**76.** Which Zod method validates data and returns a success or error result **without throwing** an error?
+**79.** While debugging stale product information, which statement correctly describes the Data Cache and the Full Route Cache?
+
+- (A) Both caches store only fetched JSON and are interchangeable
+- (B) The Data Cache stores fetched data, while the Full Route Cache stores rendered route output
+- (C) The Data Cache stores browser route segments, while the Full Route Cache stores API responses
+- (D) The Full Route Cache prevents duplicate requests only within a single render
+
+**Answer: (B)** The Data Cache stores fetched data, while the Full Route Cache stores rendered route output
+
+**80.** Which Zod method validates data and returns a success or error result **without throwing** an error?
 
 - (A) `safeParse()`
 - (B) `check()`
@@ -684,7 +720,7 @@
 
 **Answer: (A)** `safeParse()`
 
-**77.** Which library is commonly used with Next.js to define a schema and validate form data?
+**81.** Which library is commonly used with Next.js to define a schema and validate form data?
 
 - (A) Express
 - (B) Zod
@@ -693,7 +729,7 @@
 
 **Answer: (B)** Zod
 
-**78.** What does Zod's `parse()` do when the data is invalid?
+**82.** What does Zod's `parse()` do when the data is invalid?
 
 - (A) Throws an error
 - (B) Ignores the invalid fields
@@ -702,25 +738,7 @@
 
 **Answer: (A)** Throws an error
 
-**79.** How is an object schema created in Zod?
-
-- (A) `z.model({ ... })`
-- (B) `z.schema({ ... })`
-- (C) `z.object({ ... })`
-- (D) `z.form({ ... })`
-
-**Answer: (C)** `z.object({ ... })`
-
-**80.** How do you get a TypeScript type from a Zod schema?
-
-- (A) `typeof schema.type`
-- (B) `z.type(schema)`
-- (C) `schema.toType()`
-- (D) `z.infer<typeof schema>`
-
-**Answer: (D)** `z.infer<typeof schema>`
-
-**81.** Which property of the `safeParse()` result tells whether validation passed?
+**83.** Which property of the `safeParse()` result tells whether validation passed?
 
 - (A) `success`
 - (B) `passed`
@@ -729,7 +747,7 @@
 
 **Answer: (A)** `success`
 
-**82.** Which HTML attribute makes a form field mandatory?
+**84.** Which HTML attribute makes a form field mandatory?
 
 - (A) `mandatory`
 - (B) `required`
@@ -738,25 +756,16 @@
 
 **Answer: (B)** `required`
 
-**83.** Which HTML attribute sets the minimum number of characters in a text field?
+**85.** How do you read the `email` field from a `FormData` object?
 
-- (A) `minChars`
-- (B) `min`
-- (C) `minLength`
-- (D) `size`
+- (A) `formData.read("email")`
+- (B) `formData.email`
+- (C) `formData.get("email")`
+- (D) `formData["email"]`
 
-**Answer: (C)** `minLength`
+**Answer: (C)** `formData.get("email")`
 
-**84.** Which HTML attribute checks a field's value against a regular expression?
-
-- (A) `match`
-- (B) `format`
-- (C) `regex`
-- (D) `pattern`
-
-**Answer: (D)** `pattern`
-
-**85.** Which directive marks a function as a Server Action?
+**86.** Which directive marks a function as a Server Action?
 
 - (A) `"use client"`
 - (B) `"use action"`
@@ -765,7 +774,7 @@
 
 **Answer: (C)** `"use server"`
 
-**86.** Which hook is used to show errors and a pending state for a form that uses a Server Action?
+**87.** Which hook is used to show errors and a pending state for a form that uses a Server Action?
 
 - (A) `useEffect`
 - (B) `useActionState`
@@ -773,15 +782,6 @@
 - (D) `useRouter`
 
 **Answer: (B)** `useActionState`
-
-**87.** Where do Server Actions run?
-
-- (A) In a service worker
-- (B) In the CDN
-- (C) In the browser
-- (D) On the server
-
-**Answer: (D)** On the server
 
 **88.** How is a Server Action connected to a form?
 
@@ -846,7 +846,16 @@
 
 **Answer: (C)** `bind()`
 
-**95.** A Route Handler for an API endpoint must be written in a file named:
+**95.** Why must a Server Action validate its input and check authentication?
+
+- (A) Server Actions are public endpoints that can be called directly
+- (B) The browser validates everything automatically
+- (C) Next.js validates the input automatically
+- (D) Server Actions are private and cannot be called directly
+
+**Answer: (A)** Server Actions are public endpoints that can be called directly
+
+**96.** A Route Handler for an API endpoint must be written in a file named:
 
 - (A) `route.ts`
 - (B) `server.ts`
@@ -855,7 +864,7 @@
 
 **Answer: (A)** `route.ts`
 
-**96.** Which function is used to return a JSON response from a Route Handler?
+**97.** Which function is used to return a JSON response from a Route Handler?
 
 - (A) `res.send()`
 - (B) `NextResponse.json()`
@@ -864,7 +873,7 @@
 
 **Answer: (B)** `NextResponse.json()`
 
-**97.** Which HTTP status code should be returned when a new product is created successfully?
+**98.** Which HTTP status code should be returned when a new product is created successfully?
 
 - (A) 204
 - (B) 200
@@ -873,16 +882,16 @@
 
 **Answer: (D)** 201
 
-**98.** `NextResponse` is imported from:
+**99.** How do you return JSON with status code 201 from a Route Handler?
 
-- (A) `next/navigation`
-- (B) `next/server`
-- (C) `next/api`
-- (D) `next/response`
+- (A) `NextResponse.json(201, data)`
+- (B) `NextResponse.status(201)`
+- (C) `res.status(201).json(data)`
+- (D) `NextResponse.json(data, { status: 201 })`
 
-**Answer: (B)** `next/server`
+**Answer: (D)** `NextResponse.json(data, { status: 201 })`
 
-**99.** How is a `GET` handler defined in a Route Handler?
+**100.** How is a `GET` handler defined in a Route Handler?
 
 - (A) `export default function get()`
 - (B) `app.get("/", handler)`
@@ -891,7 +900,7 @@
 
 **Answer: (C)** `export async function GET(request)`
 
-**100.** How is the JSON body of a request read in a Route Handler?
+**101.** How is the JSON body of a request read in a Route Handler?
 
 - (A) `await request.json()`
 - (B) `JSON.parse(request)`
@@ -900,7 +909,7 @@
 
 **Answer: (A)** `await request.json()`
 
-**101.** How is the query parameter `q` read in a Route Handler?
+**102.** How is the query parameter `q` read in a Route Handler?
 
 - (A) `request.query.q`
 - (B) `request.body.q`
@@ -909,7 +918,7 @@
 
 **Answer: (D)** `request.nextUrl.searchParams.get("q")`
 
-**102.** In `app/api/products/[id]/route.ts`, how is the `id` read?
+**103.** In `app/api/products/[id]/route.ts`, how is the `id` read?
 
 - (A) `request.query.id`
 - (B) `process.env.id`
@@ -918,7 +927,7 @@
 
 **Answer: (C)** From the second argument: `const { id } = await params`
 
-**103.** The file `app/api/products/route.ts` handles requests to which URL?
+**104.** The file `app/api/products/route.ts` handles requests to which URL?
 
 - (A) `/api/products`
 - (B) `/products`
@@ -927,7 +936,7 @@
 
 **Answer: (A)** `/api/products`
 
-**104.** Can `route.ts` and `page.tsx` be placed in the same route folder?
+**105.** Can `route.ts` and `page.tsx` be placed in the same route folder?
 
 - (A) Yes, but only in production
 - (B) No, they conflict
@@ -936,7 +945,16 @@
 
 **Answer: (B)** No, they conflict
 
-**105.** Which status code means the request had invalid input?
+**106.** A Next.js application needs a mutation endpoint used by its web frontend, a mobile app and an external service. Which approach fits best?
+
+- (A) Use `useActionState()` as the shared HTTP endpoint
+- (B) Use a Server Action attached to a form in the web frontend
+- (C) Use `revalidatePath()` as the mutation interface
+- (D) Create a Route Handler that exposes an HTTP API
+
+**Answer: (D)** Create a Route Handler that exposes an HTTP API
+
+**107.** Which status code means the request had invalid input?
 
 - (A) 500
 - (B) 400
@@ -945,7 +963,7 @@
 
 **Answer: (B)** 400
 
-**106.** Which status code means the user is not logged in (not authenticated)?
+**108.** Which status code means the user is not logged in (not authenticated)?
 
 - (A) 409
 - (B) 403
@@ -954,7 +972,16 @@
 
 **Answer: (D)** 401
 
-**107.** Which cookie option prevents JavaScript in the browser from reading a cookie?
+**109.** Which HTTP method is used to partially update a resource?
+
+- (A) `POST`
+- (B) `PATCH`
+- (C) `DELETE`
+- (D) `GET`
+
+**Answer: (B)** `PATCH`
+
+**110.** Which cookie option prevents JavaScript in the browser from reading a cookie?
 
 - (A) `httpOnly`
 - (B) `maxAge`
@@ -963,7 +990,7 @@
 
 **Answer: (A)** `httpOnly`
 
-**108.** Which cookie option makes sure a cookie is sent only over HTTPS?
+**111.** Which cookie option makes sure a cookie is sent only over HTTPS?
 
 - (A) `path`
 - (B) `httpOnly`
@@ -972,7 +999,7 @@
 
 **Answer: (C)** `secure`
 
-**109.** Checking whether a logged-in user has the admin role before allowing them to delete a product is an example of:
+**112.** Checking whether a logged-in user has the admin role before allowing them to delete a product is an example of:
 
 - (A) Authorization
 - (B) Validation
@@ -981,7 +1008,7 @@
 
 **Answer: (A)** Authorization
 
-**110.** What is authentication?
+**113.** What is authentication?
 
 - (A) Validating form data
 - (B) Verifying who the user is
@@ -990,7 +1017,7 @@
 
 **Answer: (B)** Verifying who the user is
 
-**111.** What is authorization?
+**114.** What is authorization?
 
 - (A) Creating a new account
 - (B) Hashing a password
@@ -999,7 +1026,7 @@
 
 **Answer: (C)** Deciding what a user is allowed to do
 
-**112.** The `sameSite` cookie option mainly helps protect against:
+**115.** The `sameSite` cookie option mainly helps protect against:
 
 - (A) SQL injection
 - (B) Slow page loads
@@ -1008,16 +1035,7 @@
 
 **Answer: (D)** CSRF attacks
 
-**113.** In what unit is the `maxAge` cookie option set?
-
-- (A) Minutes
-- (B) Seconds
-- (C) Days
-- (D) Milliseconds
-
-**Answer: (B)** Seconds
-
-**114.** In Next.js 15 and later, how are cookies read in a Server Component?
+**116.** In Next.js 15 and later, how are cookies read in a Server Component?
 
 - (A) `useCookies()` from `react`
 - (B) `localStorage.getItem()`
@@ -1026,7 +1044,7 @@
 
 **Answer: (C)** `const cookieStore = await cookies()` from `next/headers`
 
-**115.** How should passwords be stored in the database?
+**117.** How should passwords be stored in the database?
 
 - (A) Hashed, for example with bcrypt
 - (B) Encoded with Base64
@@ -1035,7 +1053,7 @@
 
 **Answer: (A)** Hashed, for example with bcrypt
 
-**116.** Which library is commonly used for global client state in a Next.js application?
+**118.** Which library is commonly used for global client state in a Next.js application?
 
 - (A) Zod
 - (B) Mongoose
@@ -1044,7 +1062,7 @@
 
 **Answer: (D)** Zustand
 
-**117.** Which Zustand middleware saves the store's data in `localStorage`?
+**119.** Which Zustand middleware saves the store's data in `localStorage`?
 
 - (A) `devtools`
 - (B) `storage`
@@ -1053,7 +1071,7 @@
 
 **Answer: (C)** `persist`
 
-**118.** Which function creates a Zustand store?
+**120.** Which function creates a Zustand store?
 
 - (A) `useStore` from `next`
 - (B) `create` from `zustand`
@@ -1062,7 +1080,7 @@
 
 **Answer: (B)** `create` from `zustand`
 
-**119.** Which function updates the state inside a Zustand store?
+**121.** Which function updates the state inside a Zustand store?
 
 - (A) `set`
 - (B) `dispatch`
@@ -1071,7 +1089,7 @@
 
 **Answer: (A)** `set`
 
-**120.** Which function reads the current state inside a Zustand action?
+**122.** Which function reads the current state inside a Zustand action?
 
 - (A) `select`
 - (B) `read`
@@ -1080,7 +1098,7 @@
 
 **Answer: (D)** `get`
 
-**121.** Does Zustand require a Provider component to wrap the app?
+**123.** Does Zustand require a Provider component to wrap the app?
 
 - (A) No
 - (B) Yes, always
@@ -1089,7 +1107,7 @@
 
 **Answer: (A)** No
 
-**122.** What is local state?
+**124.** What is local state?
 
 - (A) State shared across the whole app
 - (B) Data stored in the database
@@ -1098,7 +1116,7 @@
 
 **Answer: (D)** State that belongs to a single component, usually created with `useState`
 
-**123.** What is global state?
+**125.** What is global state?
 
 - (A) Environment variables
 - (B) State that is shared across many components
@@ -1107,7 +1125,7 @@
 
 **Answer: (B)** State that is shared across many components
 
-**124.** How is a parallel route slot named in the App Router?
+**126.** How is a parallel route slot named in the App Router?
 
 - (A) `(analytics)`
 - (B) `_analytics`
@@ -1116,7 +1134,7 @@
 
 **Answer: (C)** `@analytics`
 
-**125.** Which file is rendered in a parallel route slot when no matching page is found for the current URL?
+**127.** Which file is rendered in a parallel route slot when no matching page is found for the current URL?
 
 - (A) `not-found.tsx`
 - (B) `default.tsx`
@@ -1125,7 +1143,7 @@
 
 **Answer: (B)** `default.tsx`
 
-**126.** What do parallel routes allow you to do?
+**128.** What do parallel routes allow you to do?
 
 - (A) Run two servers at once
 - (B) Create two root layouts
@@ -1134,7 +1152,7 @@
 
 **Answer: (C)** Render more than one page in the same layout at the same time
 
-**127.** How does a layout receive the content of a parallel route slot such as `@team`?
+**129.** How does a layout receive the content of a parallel route slot such as `@team`?
 
 - (A) As a prop named `team`
 - (B) Only through `children`
@@ -1143,7 +1161,7 @@
 
 **Answer: (A)** As a prop named `team`
 
-**128.** Do parallel route slots such as `@analytics` appear in the URL?
+**130.** Do parallel route slots such as `@analytics` appear in the URL?
 
 - (A) Yes, as a query parameter
 - (B) Yes, but only in production
@@ -1152,7 +1170,7 @@
 
 **Answer: (D)** No
 
-**129.** Which convention intercepts a route at the same level?
+**131.** Which convention intercepts a route at the same level?
 
 - (A) `(...)`
 - (B) `(..)`
@@ -1161,7 +1179,7 @@
 
 **Answer: (C)** `(.)`
 
-**130.** Which component is used to display optimized images in Next.js?
+**132.** Which component is used to display optimized images in Next.js?
 
 - (A) `<Img>` from `next/media`
 - (B) `<Picture>` from `next/picture`
@@ -1170,7 +1188,7 @@
 
 **Answer: (D)** `<Image>` from `next/image`
 
-**131.** Which function is used to lazy-load a component, so that its code is downloaded only when it is needed?
+**133.** Which function is used to lazy-load a component, so that its code is downloaded only when it is needed?
 
 - (A) `loadComponent()` from `next/load`
 - (B) `dynamic()` from `next/dynamic`
@@ -1179,7 +1197,7 @@
 
 **Answer: (B)** `dynamic()` from `next/dynamic`
 
-**132.** How does `next/image` help prevent layout shift?
+**134.** How does `next/image` help prevent layout shift?
 
 - (A) By requiring `width` and `height` (or `fill`) so space is reserved
 - (B) By loading every image first
@@ -1188,7 +1206,7 @@
 
 **Answer: (A)** By requiring `width` and `height` (or `fill`) so space is reserved
 
-**133.** By default, images below the visible part of the page are loaded by `next/image`:
+**135.** By default, images below the visible part of the page are loaded by `next/image`:
 
 - (A) Only after the user clicks them
 - (B) Never
@@ -1197,7 +1215,7 @@
 
 **Answer: (D)** Lazily, when they come near the viewport
 
-**134.** Which `next.config.ts` option allows images from an external domain?
+**136.** Which `next.config.ts` option allows images from an external domain?
 
 - (A) `images.cdn`
 - (B) `images.remotePatterns`
@@ -1206,16 +1224,7 @@
 
 **Answer: (B)** `images.remotePatterns`
 
-**135.** What does the `fill` prop on `<Image>` do?
-
-- (A) Fills the image with a color
-- (B) Makes the image full screen
-- (C) Makes the image fill its parent element
-- (D) Repeats the image
-
-**Answer: (C)** Makes the image fill its parent element
-
-**136.** How does `next/font/google` load Google Fonts?
+**137.** How does `next/font/google` load Google Fonts?
 
 - (A) Downloads the fonts at build time and serves them from your own domain
 - (B) Loads them only on mobile
@@ -1224,7 +1233,7 @@
 
 **Answer: (A)** Downloads the fonts at build time and serves them from your own domain
 
-**137.** What is a main benefit of `next/font`?
+**138.** What is a main benefit of `next/font`?
 
 - (A) It translates text
 - (B) It adds animations to text
@@ -1233,7 +1242,7 @@
 
 **Answer: (D)** No layout shift from fonts and no extra request to Google from the browser
 
-**138.** Which function is used to create dynamic page titles and descriptions based on route parameters?
+**139.** Which function is used to create dynamic page titles and descriptions based on route parameters?
 
 - (A) `generateMetadata`
 - (B) `setTitle`
@@ -1242,7 +1251,7 @@
 
 **Answer: (A)** `generateMetadata`
 
-**139.** Which file tells search engines which pages they are allowed to crawl?
+**140.** Which file tells search engines which pages they are allowed to crawl?
 
 - (A) `manifest.ts`
 - (B) `sitemap.ts`
@@ -1251,7 +1260,7 @@
 
 **Answer: (C)** `robots.ts`
 
-**140.** Which file gives search engines a list of the URLs on your website?
+**141.** Which file gives search engines a list of the URLs on your website?
 
 - (A) `layout.tsx`
 - (B) `sitemap.ts`
@@ -1260,7 +1269,7 @@
 
 **Answer: (B)** `sitemap.ts`
 
-**141.** How is static metadata added to a page or layout?
+**142.** How is static metadata added to a page or layout?
 
 - (A) `document.title = "..."`
 - (B) `useMetadata({ ... })`
@@ -1269,7 +1278,7 @@
 
 **Answer: (D)** `export const metadata = { ... }`
 
-**142.** What do Open Graph tags control?
+**143.** What do Open Graph tags control?
 
 - (A) Which users can log in
 - (B) How a link preview looks when the page is shared on social media
@@ -1278,7 +1287,7 @@
 
 **Answer: (B)** How a link preview looks when the page is shared on social media
 
-**143.** How do you make every page title end with "| My Shop"?
+**144.** How do you make every page title end with "| My Shop"?
 
 - (A) `title: "My Shop" + page`
 - (B) `title: { suffix: "My Shop" }`
@@ -1286,15 +1295,6 @@
 - (D) `titleSuffix: "My Shop"`
 
 **Answer: (C)** `title: { template: "%s | My Shop", default: "My Shop" }`
-
-**144.** How is a canonical URL set in the Metadata API?
-
-- (A) `alternates: { canonical: "https://example.com/page" }`
-- (B) `robots: { canonical: "..." }`
-- (C) `openGraph: { canonical: "..." }`
-- (D) `canonical: true`
-
-**Answer: (A)** `alternates: { canonical: "https://example.com/page" }`
 
 **145.** In Next.js 16, the file used to intercept requests before they reach a route is named:
 
