@@ -80,6 +80,9 @@ class Instrument {
     }
 }
 class Guitar extends Instrument {
+    constructor(type) {
+        this.type = type;
+    }
     play() {
         console.log(`Playing the ${this.type}`);
     }
