@@ -40,8 +40,6 @@ Go to college
 Attend lecture
 ```
 
-**Q2.** Create two functions named `greet()` and `welcome()`. Call them one after another and observe the order in which their messages are printed.
-
 ---
 
 ## 2. What is Blocking Behaviour?
@@ -83,8 +81,6 @@ This is called **blocking behaviour**.
 ### Activity Time
 
 **Q1.** Write a program that prints `"Start"`, then uses a `while` loop to block execution for 5 seconds, and finally prints `"End"`.
-
-**Q2.** Write a program using a `for` loop that prints numbers from 1 to 10. Observe whether the statement after the loop executes before or after all iterations are completed.
 
 ---
 
@@ -128,13 +124,6 @@ Task completed
 
 **Q1.** Write a program that prints `"Program Started"`, schedules a message `"Task Completed"` after 3 seconds using `setTimeout()`, and immediately prints `"Program Ended"`.
 
-**Q2.** Write a program that schedules two different messages using `setTimeout()`:
-
-- Print `"Hello Students"` after 2 seconds.
-- Print `"Welcome to JavaScript"` after 4 seconds.
-
-Observe the execution order.
-
 ---
 
 ## 4. Synchronous vs Asynchronous Execution
@@ -148,15 +137,7 @@ Observe the execution order.
 
 ### Activity Time
 
-**Q1.** Write a program containing:
-
-- Two `console.log()` statements.
-- One `setTimeout()` with a delay of 2 seconds.
-- Two more `console.log()` statements.
-
-Observe the difference between synchronous and asynchronous execution.
-
-**Q2.** Predict the output of the following code before executing it:
+**Q1.** Predict the output of the following code before executing it:
 
 ```js
 console.log("A");
@@ -202,14 +183,7 @@ With asynchronous programming:
 
 ### Activity Time
 
-**Q1.** Imagine you are developing a website where a user clicks a button to fetch student details from a server. Write a simple program using `setTimeout()` to simulate fetching student details after 3 seconds. Print `"Loading student details..."` immediately and display `"Student details received"` after the delay.
-
-**Q2.** Create a simple program that simulates a food delivery process:
-
-1. Print `"Order placed"`.
-2. After 2 seconds, print `"Food is being prepared"`.
-3. After another 3 seconds, print `"Food is ready for delivery"`.
-4. Print `"You can continue using the application"` immediately after starting the process.
+**Q1.** Write a simple program using `setTimeout()` to simulate fetching student details after 3 seconds. Print `"Loading student details..."` immediately and display `"Student details received"` after the delay.
 
 ---
 
@@ -285,19 +259,7 @@ Data received
 
 ### Activity Time
 
-**Q1. setTimeout()**  
-Write a program using `setTimeout()` to display `"Happy Coding!"` after 5 seconds.
-
-**Q2. setInterval()**  
-Create a digital timer using `setInterval()` that:
-
-- Starts counting from 1.
-- Displays the count after every 1 second.
-- Stops automatically when the count reaches 10 using `clearInterval()`.
-
-*(Extra Practice – Optional)*  
-**Q3.** Create a Promise that resolves with the message `"Registration Successful"` and use `.then()` to display it.  
-**Q4.** Create an asynchronous function named `getStudentData()` that uses `await` with `Promise.resolve()` to get `"Student data received"` and displays the result.
+**Q1.** Create a digital timer using `setInterval()` that starts counting from 1, displays the count every 1 second, and stops automatically when the count reaches 10 using `clearInterval()`.
 
 ---
 
