@@ -44,26 +44,111 @@ Here, `sayBye` is the **callback**.
 
 ---
 
-### 4. Callback with Asynchronous Code
+### 4. Types of Callbacks
+
+#### A. Synchronous Callbacks
+The callback is executed **immediately** (or almost immediately) during the execution of the higher-order function.
+
+**Examples:**
+- Array methods: `forEach`, `map`, `filter`, `reduce`, `find`
+- `Array.sort()`
 
 ```js
-console.log("1. Start");
+const numbers = [1, 2, 3, 4];
+
+numbers.forEach(function(num) {
+  console.log(num * 2); // This runs immediately for each element
+});
+```
+
+#### B. Asynchronous Callbacks
+The callback is executed **later**, after some asynchronous operation finishes.
+
+**Examples:**
+- `setTimeout` / `setInterval`
+- Event listeners (`addEventListener`)
+- Node.js file system methods (`fs.readFile`)
+- Database queries (older style)
+
+```js
+console.log("Start");
 
 setTimeout(function() {
-  console.log("2. This runs after 2 seconds");
+  console.log("This runs after 2 seconds");
 }, 2000);
 
-console.log("3. End");
+console.log("End");
 ```
 
 **Output:**
 ```
-1. Start
-3. End
-2. This runs after 2 seconds
+Start
+End
+This runs after 2 seconds
 ```
 
-The function inside `setTimeout` is a **callback**. It runs later.
+---
+
+### 5. Higher-Order Functions
+
+A function that takes another function as an argument (or returns a function) is called a **Higher-Order Function**.
+
+Most functions that accept callbacks are higher-order functions.
+
+```js
+function calculate(a, b, operation) {
+  return operation(a, b);
+}
+
+function add(x, y) {
+  return x + y;
+}
+
+function multiply(x, y) {
+  return x * y;
+}
+
+console.log(calculate(5, 3, add));       // 8
+console.log(calculate(5, 3, multiply));  // 15
+```
+In the above example, calculate is the higher-order function. Additionally, array methods like forEach, map, filter, and reduce are also considered higher-order functions (Built-in HOF's) in JavaScript.
+
+---
+
+### 5. Common Real-World Examples
+
+#### Example 1: setTimeout
+```js
+function greet(name) {
+  console.log(`Hello, ${name}!`);
+}
+
+setTimeout(greet, 1000, "Alex"); // "Alex" is passed as argument to greet
+```
+
+#### Example 2: Event Listener
+```js
+const button = document.querySelector("button");
+
+button.addEventListener("click", function() {
+  console.log("Button was clicked!");
+});
+```
+
+#### Example 3: Array Methods
+```js
+const users = [
+  { name: "Alice", age: 25 },
+  { name: "Bob", age: 17 },
+  { name: "Charlie", age: 30 }
+];
+
+const adults = users.filter(function(user) {
+  return user.age >= 18;
+});
+
+console.log(adults);
+```
 
 ---
 
