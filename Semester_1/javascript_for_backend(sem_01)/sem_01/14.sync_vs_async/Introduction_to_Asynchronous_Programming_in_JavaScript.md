@@ -1,5 +1,7 @@
 # Introduction to Asynchronous Programming in JavaScript
+
 ---
+
 ## 1. What is Synchronous Execution?
 
 JavaScript executes code **synchronously by default**.
@@ -26,6 +28,21 @@ Step 3
 ```
 
 JavaScript executes the first statement, then the second, and finally the third.
+
+### Activity Time
+
+**Q1.** Write a JavaScript program that prints the following messages in the exact order using `console.log()`:
+
+```text
+Wake up
+Get ready
+Go to college
+Attend lecture
+```
+
+**Q2.** Create two functions named `greet()` and `welcome()`. Call them one after another and observe the order in which their messages are printed.
+
+---
 
 ## 2. What is Blocking Behaviour?
 
@@ -63,6 +80,14 @@ Program ended
 
 This is called **blocking behaviour**.
 
+### Activity Time
+
+**Q1.** Write a program that prints `"Start"`, then uses a `while` loop to block execution for 5 seconds, and finally prints `"End"`.
+
+**Q2.** Write a program using a `for` loop that prints numbers from 1 to 10. Observe whether the statement after the loop executes before or after all iterations are completed.
+
+---
+
 ## 3. What is Asynchronous Execution?
 
 Asynchronous execution allows JavaScript to start a time-consuming task and continue executing other code without waiting for that task to finish.
@@ -99,6 +124,19 @@ Task completed
 
 **Important:** `setTimeout()` does not block JavaScript while waiting for the timer.
 
+### Activity Time
+
+**Q1.** Write a program that prints `"Program Started"`, schedules a message `"Task Completed"` after 3 seconds using `setTimeout()`, and immediately prints `"Program Ended"`.
+
+**Q2.** Write a program that schedules two different messages using `setTimeout()`:
+
+- Print `"Hello Students"` after 2 seconds.
+- Print `"Welcome to JavaScript"` after 4 seconds.
+
+Observe the execution order.
+
+---
+
 ## 4. Synchronous vs Asynchronous Execution
 
 | Synchronous | Asynchronous |
@@ -107,6 +145,38 @@ Task completed
 | Waits for the current operation to finish. | Does not block the main execution flow while waiting. |
 | Long-running tasks can block execution. | Helps avoid blocking during waiting operations. |
 | Example: Normal functions and loops. | Example: Timers, network requests and file operations. |
+
+### Activity Time
+
+**Q1.** Write a program containing:
+
+- Two `console.log()` statements.
+- One `setTimeout()` with a delay of 2 seconds.
+- Two more `console.log()` statements.
+
+Observe the difference between synchronous and asynchronous execution.
+
+**Q2.** Predict the output of the following code before executing it:
+
+```js
+console.log("A");
+
+setTimeout(() => {
+  console.log("B");
+}, 2000);
+
+console.log("C");
+
+setTimeout(() => {
+  console.log("D");
+}, 1000);
+
+console.log("E");
+```
+
+Write the correct output and explain why.
+
+---
 
 ## 5. Why Do We Need Asynchronous Programming?
 
@@ -129,6 +199,19 @@ With asynchronous programming:
 - The response is processed when it arrives.
 
 **Therefore, asynchronous programming helps us build responsive and efficient applications.**
+
+### Activity Time
+
+**Q1.** Imagine you are developing a website where a user clicks a button to fetch student details from a server. Write a simple program using `setTimeout()` to simulate fetching student details after 3 seconds. Print `"Loading student details..."` immediately and display `"Student details received"` after the delay.
+
+**Q2.** Create a simple program that simulates a food delivery process:
+
+1. Print `"Order placed"`.
+2. After 2 seconds, print `"Food is being prepared"`.
+3. After another 3 seconds, print `"Food is ready for delivery"`.
+4. Print `"You can continue using the application"` immediately after starting the process.
+
+---
 
 ## 6. Introduction to Asynchronous Features in JavaScript
 
@@ -200,6 +283,24 @@ getData();
 Data received
 ```
 
+### Activity Time
+
+**Q1. setTimeout()**  
+Write a program using `setTimeout()` to display `"Happy Coding!"` after 5 seconds.
+
+**Q2. setInterval()**  
+Create a digital timer using `setInterval()` that:
+
+- Starts counting from 1.
+- Displays the count after every 1 second.
+- Stops automatically when the count reaches 10 using `clearInterval()`.
+
+*(Extra Practice – Optional)*  
+**Q3.** Create a Promise that resolves with the message `"Registration Successful"` and use `.then()` to display it.  
+**Q4.** Create an asynchronous function named `getStudentData()` that uses `await` with `Promise.resolve()` to get `"Student data received"` and displays the result.
+
+---
+
 ## 7. Important Points to Remember
 
 1. JavaScript executes normal code synchronously by default.
@@ -210,6 +311,8 @@ Data received
 6. Promises represent the future result of an operation.
 7. `async` and `await` help us work with Promises.
 
+---
+
 ## 8. Summary
 
 **Synchronous Programming:** Execute code one statement at a time, waiting for each operation to finish.
@@ -218,108 +321,9 @@ Data received
 
 Asynchronous programming is an important part of JavaScript because it helps us build responsive websites and scalable applications.
 
+---
 
-## 9. Practice Questions 
-
-### 1. Synchronous Execution
-
-**Q1.** Write a JavaScript program to print the following messages in the given order using `console.log()`:
-
-```text
-Wake up
-Get ready
-Go to college
-Attend lecture
-```
-
-**Q2.** Create two functions, `greet()` and `welcome()`. Call them one after another and observe the order in which their messages are printed.
-
-### 2. Blocking Behaviour
-
-**Q1.** Write a program that prints `"Start"`, then uses a `while` loop to block execution for 5 seconds, and finally prints `"End"`.
-
-**Q2.** Write a program using a `for` loop that prints numbers from 1 to 10. Observe whether the statement after the loop executes before or after all iterations are completed.
-
-### 3. Asynchronous Execution
-
-**Q1.** Write a program that prints `"Program Started"`, schedules a message `"Task Completed"` after 3 seconds using `setTimeout()`, and immediately prints `"Program Ended"`.
-
-**Q2.** Write a program that schedules two different messages using `setTimeout()`:
-
-- Print `"Hello Students"` after 2 seconds.
-- Print `"Welcome to JavaScript"` after 4 seconds.
-
-Observe the execution order.
-
-### 4. Synchronous vs Asynchronous Execution
-
-**Q1.** Write a program containing:
-
-- Two `console.log()` statements.
-- One `setTimeout()` with a delay of 2 seconds.
-- Two more `console.log()` statements.
-
-Observe the difference between synchronous and asynchronous execution.
-
-**Q2.** Predict the output of the following code before executing it:
-
-```js
-console.log("A");
-
-setTimeout(() => {
-  console.log("B");
-}, 2000);
-
-console.log("C");
-
-setTimeout(() => {
-  console.log("D");
-}, 1000);
-
-console.log("E");
-```
-
-Write the correct output and explain why.
-
-### 5. Need for Asynchronous Programming
-
-**Q1.** Imagine you are developing a website where a user clicks a button to fetch student details from a server. Write a simple program using `setTimeout()` to simulate fetching student details after 3 seconds. Print `"Loading student details..."` immediately and display `"Student details received"` after the delay.
-
-**Q2.** Create a simple program that simulates a food delivery process:
-
-1. Print `"Order placed"`.
-2. After 2 seconds, print `"Food is being prepared"`.
-3. After another 3 seconds, print `"Food is ready for delivery"`.
-4. Print `"You can continue using the application"` immediately after starting the process.
-
-### 6. Asynchronous Features in JavaScript
-
-**Q1. setTimeout()**
-
-Write a program using `setTimeout()` to display `"Happy Coding!"` after 5 seconds.
-
-**Q2. setInterval()**
-
-Create a digital timer using `setInterval()` that:
-
-- Starts counting from 1.
-- Displays the count after every 1 second.
-- Stops automatically when the count reaches 10 using `clearInterval()`.
-
-**Q3. Promises**
-
-Create a Promise that resolves with the message `"Registration Successful"`.
-
-Use `.then()` to display the resolved message.
-
-**Q4. Async and Await**
-
-Create an asynchronous function named `getStudentData()`.
-
-- Use `await` with `Promise.resolve()` to get `"Student data received"`.
-- Display the result using `console.log()`.
-
-### 7. Understanding Asynchronous Execution
+## 9. Additional Practice Questions (Understanding Asynchronous Execution)
 
 **Q1.** Predict the output of the following code before executing it:
 
