@@ -1,119 +1,111 @@
 
----
 
-### Practice Set – JavaScript & Asynchronous Programming 
+### Practice Set – JavaScript & Asynchronous Programming
 
 **Q1.**  
-Given:  
-```js
-const colors = ["Red", "Blue", "Green", "Yellow", "Purple"];
-```  
-Use `sort()` on a **copy** of the array to arrange the colors alphabetically.  
-Expected output: `["Blue", "Green", "Purple", "Red", "Yellow"]`
+Use `setTimeout()` to print `"Exam Starts Now"` after **4 seconds**.  
+Expected output: `Exam Starts Now`
 
 **Q2.**  
-Use `setTimeout()` to print `"Welcome to JS"` after **3 seconds**.  
-Expected output: `Welcome to JS`
+Given:  
+```js
+const nums = [15, 28, 9, 42, 33, 7];
+```  
+Use `indexOf()` to find the position of the number **42**.  
+Expected output: `3`
 
 **Q3.**  
-Given:  
-```js
-const book = { title: "JS Guide", pages: 250, author: "Alex" };
-```  
-Write an **arrow function** that returns the number of pages after a **20% discount** (i.e., 80% of original pages).  
-Expected output: `200`
+Use `reduce()` on the `nums` array to find the **sum** of all elements.  
+Expected output: `134`
 
 **Q4.**  
-Given:  
-```js
-const numbers = [12, 45, 8, 67, 23, 90];
-```  
-Use `slice()` to extract the elements from index **1 to 4** (not including 4).  
-Expected output: `[45, 8, 67]`
+Use `find()` to get the **first number greater than 30** from the `nums` array.  
+Expected output: `42`
 
 **Q5.**  
-Use a `for...in` loop to calculate the **total salary** of all employees.  
-Given:  
-```js
-const employees = { Ravi: 35000, Sneha: 42000, Karan: 28000 };
-```  
-Expected output: `105000`
+Use `some()` to check whether **any** number in the `nums` array is less than **10**.  
+Expected output: `true`
 
 **Q6.**  
-Use `filter()` on the `numbers` array to get all numbers that are **greater than 30**.  
-Expected output: `[45, 67, 90]`
+Use `join()` to convert the `nums` array into a single string separated by `" - "`.  
+Expected output: `15 - 28 - 9 - 42 - 33 - 7`
 
 **Q7.**  
-Use the **spread operator** to create a copy of the `book` object and add a new property `language: "English"`.  
-Expected output: `{ title: "JS Guide", pages: 250, author: "Alex", language: "English" }`
+Given:  
+```js
+const product = { name: "Laptop", price: 45000, brand: "Dell" };
+```  
+Write an **arrow function** that returns the price after adding **18% GST**.  
+Expected output: `53100`
 
 **Q8.**  
-Use `setInterval()` to print `"Tick"` every **2 seconds**. Stop after printing it **4 times** using `clearInterval()`.  
-Expected output:  
-```
-Tick
-Tick
-Tick
-Tick
-```
+Using a **template literal**, print a sentence showing the product name and brand.  
+Expected output: `Laptop is from Dell`
 
 **Q9.**  
-Use `Object.keys()` to print all employee names.  
-Expected output: `["Ravi", "Sneha", "Karan"]`
+Use the **spread operator** to create a new array that contains all elements of `nums` plus the numbers `100` and `200` at the end.  
+Expected output: `[15, 28, 9, 42, 33, 7, 100, 200]`
 
 **Q10.**  
-Using a **template literal**, print a sentence that shows the title and author of the book.  
-Expected output: `JS Guide is written by Alex`
+Use **destructuring** to extract `name` and `price` from the `product` object, and also give a default value `inStock = true`.  
+Expected output: `Laptop, 45000, true`
 
 **Q11.**  
-Use `map()` to convert every color name in the `colors` array to **lowercase**.  
-Expected output: `["red", "blue", "green", "yellow", "purple"]`
-
-**Q12.**  
-Print Ravi’s salary using **dot notation** and Sneha’s salary using **bracket notation**.  
-Expected output: `35000, 42000`
-
-**Q13.**  
-Use `forEach()` on the `numbers` array to calculate the **product** of all numbers.  
-Expected output: `40240800` (or the correct calculated product)
-
-**Q14.**  
-Use **destructuring** to extract `title`, `pages` and a default property `edition` with value `1`.  
-Expected output: `JS Guide, 250, 1`
-
-**Q15.**  
-Use `Object.values()` to find the **lowest** salary.  
-Expected output: `28000`
-
-**Q16.**  
-Use `concat()` to add `[5, 15]` to the end of the `numbers` array, then use `reverse()` on the new array.  
-Expected output: `[15, 5, 90, 23, 67, 8, 45, 12]`
-
-**Q17.**  
-Use `splice()` on a **copy** of the `colors` array to replace `"Green"` with `"Orange"`.  
-Expected output: `["Red", "Blue", "Orange", "Yellow", "Purple"]`
-
-**Q18.**  
 Predict the output of the following code and give a one-line reason:  
 ```js
-function test() {
-  console.log(city);
-  var city = "Mumbai";
-  console.log(city);
+function demo() {
+  console.log(item);
+  let item = "Pen";
+  console.log(item);
 }
-test();
+demo();
 ```
 
-**Q19.**  
-Use `Object.entries()` to print the names of employees whose salary is **above 30000**.  
+**Q12.**  
+Given:  
+```js
+const scores = { Ankit: 78, Priya: 92, Rohan: 65, Neha: 88 };
+```  
+Print Ankit’s score using **dot notation** and Priya’s score using **bracket notation**.  
+Expected output: `78, 92`
+
+**Q13.**  
+Use a `for...in` loop to count how many students scored **more than 80**.  
+Expected output: `2`
+
+**Q14.**  
+Use `Object.keys()` to find the **number of students**.  
+Expected output: `4`
+
+**Q15.**  
+Use `Object.values()` and `Math.max(... )` to find the **highest score**.  
+Expected output: `92`
+
+**Q16.**  
+Use `Object.entries()` to print the names of students who scored **less than 70**.  
 Expected output:  
 ```
-Ravi
-Sneha
+Rohan
 ```
 
+**Q17.**  
+Given:  
+```js
+const cities = ["Pune", "Delhi", "Mumbai", "Chennai", "Kolkata"];
+```  
+Use `includes()` to check whether `"Mumbai"` is present in the array.  
+Expected output: `true`
+
+**Q18.**  
+Use `findIndex()` to get the index of the city `"Chennai"`.  
+Expected output: `3`
+
+**Q19.**  
+Use `every()` to check whether **all** city names have more than **3 letters**.  
+Expected output: `true`
+
 **Q20.**  
-Use `filter()` to get only those color names that have **more than 4 letters**.  
-Expected output: `["Green", "Yellow", "Purple"]`
+Use `push()` to add `"Hyderabad"` at the end of a **copy** of the `cities` array, then use `shift()` to remove the first city from that new array.  
+Expected output: `["Delhi", "Mumbai", "Chennai", "Kolkata", "Hyderabad"]`
 
 ---
