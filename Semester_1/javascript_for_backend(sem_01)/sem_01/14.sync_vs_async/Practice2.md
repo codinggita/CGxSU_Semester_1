@@ -1,7 +1,5 @@
 
-
 ### Practice Questions – JavaScript & Asynchronous Programming
-
 
 **Q1.**  
 Use `setTimeout()` to print `"Exam Starts Now"` after **2 seconds**.  
@@ -21,6 +19,10 @@ Call it with `75, 88, 92, 60, 85`.
 Expected output: `[88, 92, 85]`
 
 **Q4.**  
+Given:  
+```js
+const productPrices = [450, 780, 320, 900, 550, 670];
+```  
 Use `forEach()` on `productPrices` to calculate both the **total** and the **minimum** price.  
 Expected output: `Total = 3670, Minimum = 320`
 
@@ -29,6 +31,10 @@ Create a class `Car` with a constructor accepting `model` and `year`. Add a meth
 Expected output: `Model: City, Year: 2022`
 
 **Q6.**  
+Given:  
+```js
+const productPrices = [450, 780, 320, 900, 550, 670];
+```  
 Use `filter()` to get all prices **strictly less than 600**, then reverse the resulting array.  
 Expected output: `[550, 320, 450]`
 
@@ -55,14 +61,27 @@ Processing...
 ```
 
 **Q10.**  
+Given:  
+```js
+const cities = ["Surat", "Rajkot", "Vadodara", "Bhavnagar", "Jamnagar"];
+```  
 Create a copy of `cities`. Use `splice()` to remove the **first two** cities and insert `"Ahmedabad"` and `"Mehsana"` at the beginning. Print using **`,`** separator.  
 Expected output: `Ahmedabad,Mehsana,Vadodara,Bhavnagar,Jamnagar`
 
 **Q11.**  
+Given:  
+```js
+const title = "Clean Code";
+const author = "Robert";
+```  
 Using **enhanced object literals**, create an object that has property shorthand for `title` and `author`, and a method `info()` that returns `"<title> by <author>"`.  
 Expected output: `Clean Code by Robert`
 
 **Q12.**  
+Given:  
+```js
+const productPrices = [450, 780, 320, 900, 550, 670];
+```  
 Use `splice()` to remove the **last three** elements from a copy of `productPrices`, then use `concat()` to add `[1100, 1300]`.  
 Expected output: `[450, 780, 320, 1100, 1300]`
 
@@ -80,6 +99,10 @@ Expected output:
 ```
 
 **Q14.**  
+Given:  
+```js
+const cities = ["Surat", "Rajkot", "Vadodara", "Bhavnagar", "Jamnagar"];
+```  
 Use `filter()` to get cities whose name length is **greater than 7**, then print them using **` | `** separator.  
 Expected output: `Vadodara | Bhavnagar | Jamnagar`
 
@@ -96,6 +119,10 @@ Create a parent class `Person` with `name`. Create a child class `Employee` that
 Expected output: `Name: Neha, Salary: 42000`
 
 **Q17.**  
+Given:  
+```js
+const cities = ["Surat", "Rajkot", "Vadodara", "Bhavnagar", "Jamnagar"];
+```  
 Use `map()` to convert every city name to **uppercase** and append the text `" City"`.  
 Expected output: `["SURAT City", "RAJKOT City", "VADODARA City", "BHAVNAGAR City", "JAMNAGAR City"]`
 
@@ -108,6 +135,10 @@ console.log(x);
 ```
 
 **Q19.**  
+Given:  
+```js
+const laptop = { brand: "Dell", price: 55000, model: "Inspiron" };
+```  
 Use a template literal to print: `"Dell Inspiron is priced at 55000"`.  
 Expected output: `Dell Inspiron is priced at 55000`
 
@@ -122,10 +153,18 @@ Expected output:
 ```
 
 **Q21.**  
+Given:  
+```js
+const laptop = { brand: "Dell", price: 55000, model: "Inspiron" };
+```  
 Use the spread operator to copy the `laptop` object and add two new properties: `color: "black"` and `ram: "16GB"`.  
 Expected output: `{ brand: "Dell", price: 55000, model: "Inspiron", color: "black", ram: "16GB" }`
 
 **Q22.**  
+Given:  
+```js
+const laptop = { brand: "Dell", price: 55000, model: "Inspiron" };
+```  
 Use destructuring to extract `brand` and `model`, and give a default value `warranty = 1` for a missing property.  
 Expected output: `Dell, Inspiron, 1`
 
@@ -151,6 +190,10 @@ Call with `(2, 4, 5, 3)`.
 Expected output: `60`
 
 **Q26.**  
+Given:  
+```js
+const prices = { base: 1299, sale: 999, bulk: 850 };
+```  
 Use a `for...in` loop on the nested `prices` object to calculate the **average** of all three prices.  
 Expected output: `1049.333...` (or approximately `1049.33`)
 
@@ -167,8 +210,12 @@ Using enhanced object literals, create an object with a **computed property** na
 Expected output: `{ status: "Active", check: [Function] }`
 
 **Q29.**  
-Use `find()` to get the **first number that is divisible by 5**.  
-Expected output: `25`
+Given:  
+```js
+const numbers = [12, 25, 8, 40, 15, 30];
+```  
+use shift(), pop(), unshift(5), and push(50) on a copy.  
+Expected output: `[5, 25, 8, 40, 15, 50]`
 
 **Q30.**  
 Write an `if-else if-else` ladder for temperature `temp = 32`:  
@@ -178,10 +225,18 @@ Write an `if-else if-else` ladder for temperature `temp = 32`:
 Expected output: `Warm`
 
 **Q31.**  
+Given:  
+```js
+const prices = { base: 1299, sale: 999, bulk: 850 };
+```  
 Use `Object.keys()` on the nested `prices` object and print the keys joined by **` - `**.  
 Expected output: `base - sale - bulk`
 
 **Q32.**  
+Given:  
+```js
+const numbers = [12, 25, 8, 40, 15, 30];
+```  
 Use `includes()` to check whether **15** exists in the `numbers` array.  
 Expected output: `true`
 
@@ -190,6 +245,10 @@ Create a parent class `Shape` with a method `area()`. Create a child class `Rect
 Expected output: `48` (for length=8, width=6)
 
 **Q34.**  
+Given:  
+```js
+const prices = { base: 1299, sale: 999, bulk: 850 };
+```  
 Use `Object.values()` on the nested `prices` object to find the **lowest** price.  
 Expected output: `850`
 
@@ -204,10 +263,18 @@ Expected output:
 ```
 
 **Q36.**  
+Given:  
+```js
+const numbers = [12, 25, 8, 40, 15, 30];
+```  
 Use `indexOf()` to find the position of **40** in the `numbers` array.  
 Expected output: `3`
 
 **Q37.**  
+Given:  
+```js
+const prices = { base: 1299, sale: 999, bulk: 850 };
+```  
 Use `Object.entries()` on the nested `prices` object to print only the entries where the value is **less than 1000**.  
 Expected output:  
 ```
@@ -232,6 +299,10 @@ Use a template literal to print: `"Junagadh in Gujarat is famous for Gir"`.
 Expected output: `Junagadh in Gujarat is famous for Gir`
 
 **Q40.**  
+Given:  
+```js
+const numbers = [12, 25, 8, 40, 15, 30];
+```  
 Use the spread operator to create a new array containing all elements of `numbers` followed by `100` and `200`.  
 Expected output: `[12, 25, 8, 40, 15, 30, 100, 200]`
 
@@ -241,7 +312,11 @@ Call with `("start", 10, 20, 30)`.
 Expected output: `[30, 20, 10]`
 
 **Q42.**  
-Use destructuring with rest to separate the **last** element from the rest of the `numbers` array (hint: reverse first or use appropriate technique).  
+Given:  
+```js
+const numbers = [12, 25, 8, 40, 15, 30];
+```  
+Use destructuring with rest to separate the **last** element from the rest of the `numbers` array.  
 Expected output: `Last = 30 | Others = [12, 25, 8, 40, 15]`
 
 **Q43.**  
@@ -255,7 +330,7 @@ demo();
 ```
 
 **Q44.**  
-Create a class `Counter` with a private-like count (initialized to 0). Add methods `increment()` and `getCount()`. Call `increment()` three times and print the count.  
+Create a class `Counter` with a count (initialized to 0). Add methods `increment()` and `getCount()`. Call `increment()` three times and print the count.  
 Expected output: `3`
 
 **Q45.**  
@@ -276,6 +351,10 @@ Write nested `for` loops to print this pattern:
 Expected output: the pattern shown above
 
 **Q47.**  
+Given:  
+```js
+const staff = { id: 205, name: "Pooja", dept: "HR" };
+```  
 Use `Object.entries()` on the `staff` object to print only the properties whose values are **strings**.  
 Expected output:  
 ```
