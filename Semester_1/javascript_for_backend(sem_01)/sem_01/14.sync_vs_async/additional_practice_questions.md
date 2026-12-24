@@ -19,11 +19,11 @@ Use `reduce()` on the `nums` array to find the **sum** of all elements.
 Expected output: `134`
 
 **Q4.**  
-Use `find()` to get the **first number greater than 30** from the `nums` array.  
+find **first number greater than 30** from the `nums` array.  
 Expected output: `42`
 
 **Q5.**  
-Use `some()` to check whether **any** number in the `nums` array is less than **10**.  
+return boolean if **any** number in the `nums` array is less than **10**.  
 Expected output: `true`
 
 **Q6.**  
