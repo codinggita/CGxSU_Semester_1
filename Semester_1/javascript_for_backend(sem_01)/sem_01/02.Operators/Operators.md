@@ -16,7 +16,7 @@ An **operator** is a symbol that tells JavaScript to perform a specific mathemat
 | Arithmetic           | `+`, `-`, `*`, `/`, `%`, `**`                |
 | Assignment           | `=`, `+=`, `-=`, `*=`, `/=`, `%=`, `**=`     |
 | Comparison & Relational | `==`, `!=`, `===`, `!==`, `>`, `<`, `>=`, `<=` |
-| Logical              | `&&`, `||`, `!`                               |
+| Logical              | `&&`, `\|\|`, `!`                               |
 | Increment/Decrement  | `++`, `--`                                   |
 | Type                 | `typeof`                                     |
 
