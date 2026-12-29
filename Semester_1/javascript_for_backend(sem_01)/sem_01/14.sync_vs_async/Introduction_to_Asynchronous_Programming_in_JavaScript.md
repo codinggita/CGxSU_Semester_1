@@ -217,6 +217,38 @@ setInterval(() => {
 
 The callback runs approximately every 2 seconds until the interval is stopped.
 
+#### Stopping the Interval with `clearInterval()`
+
+`setInterval()` keeps running forever unless we stop it.  
+To stop it, we use **`clearInterval()`**.
+
+We store the interval ID returned by `setInterval()` and pass that ID to `clearInterval()`.
+
+**Simple Countdown Example:**
+
+```js
+let count = 3;
+
+const timer = setInterval(() => {
+  if (count > 0) {
+    console.log("CountDown " + count);
+    count--;
+  } else {
+    console.log("Times up!!!");
+    clearInterval(timer);   // stops the interval
+  }
+}, 1000);
+```
+
+**Output:**
+
+```text
+CountDown 3
+CountDown 2
+CountDown 1
+Times up!!!
+```
+
 ### C. Promises
 
 A Promise represents the eventual completion or failure of an asynchronous operation.
